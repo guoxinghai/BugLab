@@ -1,0 +1,2 @@
+
+14f1f95bea65e21f5f8419e7955676ff4521e631	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/object-hash","integrity":null,"time":1782225117365,"size":"262","metadata":{"time":1782225117365,"url":"http://registry.npm.taobao.org/object-hash","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/object-hash"},"options":{"compress":true},"status":301}}

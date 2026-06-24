@@ -1,0 +1,2 @@
+
+29cb5524433a7070a75fbf2450b3cf35059e8cca	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/ts-interface-checker","integrity":null,"time":1782225121482,"size":"262","metadata":{"time":1782225121482,"url":"http://registry.npm.taobao.org/ts-interface-checker","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/ts-interface-checker"},"options":{"compress":true},"status":301}}

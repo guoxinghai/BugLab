@@ -1,0 +1,2 @@
+
+c6953c05d523af835fd95570e27f043aa41091be	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-zoom","integrity":null,"time":1782225115629,"size":"262","metadata":{"time":1782225115629,"url":"http://registry.npm.taobao.org/d3-zoom","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/d3-zoom"},"options":{"compress":true},"status":301}}

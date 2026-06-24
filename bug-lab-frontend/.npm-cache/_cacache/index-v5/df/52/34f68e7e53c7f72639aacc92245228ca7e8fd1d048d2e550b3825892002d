@@ -1,0 +1,2 @@
+
+1a04881caab3082b5ffdb2d9c68c5bbfdf730006	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/glob-parent","integrity":null,"time":1782225117241,"size":"262","metadata":{"time":1782225117241,"url":"http://registry.npm.taobao.org/glob-parent","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/glob-parent"},"options":{"compress":true},"status":301}}

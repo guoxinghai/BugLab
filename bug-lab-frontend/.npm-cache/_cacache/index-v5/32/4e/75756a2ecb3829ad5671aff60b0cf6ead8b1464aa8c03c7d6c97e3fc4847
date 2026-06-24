@@ -1,0 +1,2 @@
+
+6ac9af5296c7fb78b2079aa9fa1184fdfcdeb7a4	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@jridgewell%2fgen-mapping","integrity":null,"time":1782225121385,"size":"262","metadata":{"time":1782225121385,"url":"http://registry.npm.taobao.org/@jridgewell%2fgen-mapping","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/@jridgewell%2fgen-mapping"},"options":{"compress":true},"status":301}}

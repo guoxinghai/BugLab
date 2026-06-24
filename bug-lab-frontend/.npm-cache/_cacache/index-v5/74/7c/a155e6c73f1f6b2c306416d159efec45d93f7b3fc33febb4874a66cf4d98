@@ -1,0 +1,2 @@
+
+1b5949d35bd082cfda2ca1ff60a89c0a15591f8a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/yaml","integrity":null,"time":1782225120924,"size":"262","metadata":{"time":1782225120924,"url":"http://registry.npm.taobao.org/yaml","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/yaml"},"options":{"compress":true},"status":301}}

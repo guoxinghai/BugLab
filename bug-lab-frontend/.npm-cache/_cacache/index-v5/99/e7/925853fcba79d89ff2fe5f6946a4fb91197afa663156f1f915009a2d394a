@@ -1,0 +1,2 @@
+
+3c73272ad4d7d36845bd8f95cfd844b22a43ff68	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@types%2fweb-bluetooth","integrity":null,"time":1782225117956,"size":"262","metadata":{"time":1782225117956,"url":"http://registry.npm.taobao.org/@types%2fweb-bluetooth","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:51 GMT","location":"https://registry.npmmirror.com/@types%2fweb-bluetooth"},"options":{"compress":true},"status":301}}

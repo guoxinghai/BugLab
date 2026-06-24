@@ -1,0 +1,2300 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpsCustomData="http://www.wps.cn/officeDocument/2013/wpsCustomData" mc:Ignorable="w14 w15 wp14">
+  <w:body>
+    <w:p w14:paraId="31CDF7F6">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>一、项目概述</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="742EED29">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:firstLine="420" w:firstLineChars="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:color w:val="000000"/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+        </w:rPr>
+        <w:t>本项目为 Bug 模拟测试练习平台，采用 Java 后端 + Vue 前端实现完整前后端系统。平台以审批流程为核心业务场景，支持管理员自定义植入 Bug，供测试人员进行缺陷发现练习。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="66197428">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w14:paraId="5333A1B4">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>二、核心功能模块</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="25FEBE0A">
+      <w:pPr>
+        <w:pStyle w:val="3"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>1. 用户管理模块</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="51FE5F33">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>用户列表</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：姓名、角色</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>列表</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>、账号状态，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>支持</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>姓名</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>（</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>模糊搜索</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>），</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>角色，状态搜索</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5BD4D1A2">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>基础操作</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：新增用户（姓名、初始密码）、删除用户、重置密码</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="41118B5C">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>角色分配</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：支持为单个用户分配 / 取消多个角色（用户与角色为一对多关系）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="262E4D0D">
+      <w:pPr>
+        <w:pStyle w:val="3"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>2. 角色与权限管理模块</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3E446B85">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>预置角色</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：固定 5 种角色 —— 管理员、审核员、复核员、领导、</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>发起人</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+        <w:t>、</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>分发员</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7890323E">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="2"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>菜单权限</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：为角色分配前端页面菜单权限，未授权角色看不到对应菜单</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="42994CA7">
+      <w:pPr>
+        <w:pStyle w:val="3"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>3. 流程管理模块</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1608FEDF">
+      <w:pPr>
+        <w:pStyle w:val="4"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>3.1 流程配置（管理员操作）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6D2F33CC">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>新建流程</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：设置流程名称、配置基础表单字段（文本、日期、多行文本）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1EC5D566">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>节点配置</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：按顺序添加审批节点，每个节点绑定一个对应审批角色</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="200E6B21">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>流转规则</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>节点</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t xml:space="preserve">规则 —— </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>发起节点：发起人发起流程，分发节点：分发员分发该条流程的审核员，复核员和领导给对应用户，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>审批</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>节点：审核员审核</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>通过则进入下一节点，驳回则退回</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>发起节点，复核节点：复核员复</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>核</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+        <w:t>通过则进入下一节点，驳回则退回</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>上一节点，领导节点：领导审批通过则办结，驳回则驳回上一节点。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6D06581D">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="3"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>流程删除</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>：在流程列表可删除流程。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="431B9E35">
+      <w:pPr>
+        <w:pStyle w:val="4"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>3.2 流程审批（业务操作）</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="442800A4">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>发起流程</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：展示所有已上线流程，填写表单后提交，自动流转至</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>下个</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>节点</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="71C86E6F">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>待办</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：展示当前登录角色的待处理</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>流程</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>点击则进入详情处理</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="511B69B7">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>流程查询</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：支持查看「我发起的」「我</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>经</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>办的」流程，可查看完整审批记录与当前状态</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>若处于当前用户待处理状态则显示显示处理按钮，否则显示查看按钮可进入查看详情。</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3B93E83B">
+      <w:pPr>
+        <w:pStyle w:val="3"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>4. Bug 自定义模块</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7CC76B4E">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="5"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>Bug 信息管理</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：新增、编辑、删除 Bug，填写 Bug 名称、缺陷类型、触发位置、表现效果</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="62F75C8D">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="5"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>Bug 植入绑定</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：将 Bug 绑定到</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+        </w:rPr>
+        <w:t>界面，</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>流程节点</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="619EE666">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="5"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>一键开关</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>：Bug 支持启用 / 禁用，启用后对应位置出现缺陷效果</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7B9A4548">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>三、预置角色权限说明</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="54792437">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+          <w:color w:val="000000"/>
+          <w:kern w:val="0"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+        </w:rPr>
+        <w:t>表格</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto"/>
+        <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        <w:tblInd w:w="0" w:type="dxa"/>
+        <w:tblBorders>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:tblBorders>
+        <w:shd w:val="clear"/>
+        <w:tblLayout w:type="autofit"/>
+        <w:tblCellMar>
+          <w:top w:w="0" w:type="dxa"/>
+          <w:left w:w="0" w:type="dxa"/>
+          <w:bottom w:w="0" w:type="dxa"/>
+          <w:right w:w="0" w:type="dxa"/>
+        </w:tblCellMar>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="615"/>
+        <w:gridCol w:w="4415"/>
+      </w:tblGrid>
+      <w:tr w14:paraId="3F0A35DD">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblHeader/>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="5A757B0F">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>角色</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="5EF0D612">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:b/>
+                <w:bCs/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>权限范围</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="5470118A">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="14EBAC63">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>管理员</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="249C1F27">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>全部功能权限，含用户、角色、流程配置、Bug 管理</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="0395CD04">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="759DE18A">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>分发员</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="3EF379E0">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:hint="default"/>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:lang w:val="en-US"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>为</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>流程</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>相关角色分配用户</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="3C8AC273">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="78C16481">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>审核员</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="11B5B148">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>对应节点审批、查看自己的待办 / 已办流程</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="40AE9A5C">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="71A23392">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>复核员</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="487A90EE">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>对应节点</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>复合</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>、查看自己的待办 / 已办流程</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="6B4E1C14">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="56F779B2">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>领导</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="035977F6">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>对应节点终审、查看全量流程列表与详情</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w14:paraId="4453E4A3">
+        <w:tblPrEx>
+          <w:tblBorders>
+            <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideH w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+            <w:insideV w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          </w:tblBorders>
+          <w:tblCellMar>
+            <w:top w:w="0" w:type="dxa"/>
+            <w:left w:w="0" w:type="dxa"/>
+            <w:bottom w:w="0" w:type="dxa"/>
+            <w:right w:w="0" w:type="dxa"/>
+          </w:tblCellMar>
+        </w:tblPrEx>
+        <w:trPr>
+          <w:tblCellSpacing w:w="15" w:type="dxa"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="57CE02BD">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:hint="default" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:color w:val="000000"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN"/>
+              </w:rPr>
+              <w:t>发起人</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="0" w:type="auto"/>
+            <w:shd w:val="clear"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w14:paraId="5029D58C">
+            <w:pPr>
+              <w:keepNext w:val="0"/>
+              <w:keepLines w:val="0"/>
+              <w:widowControl/>
+              <w:suppressLineNumbers w:val="0"/>
+              <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+              <w:ind w:left="0" w:right="0"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:hint="default" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" w:ascii="宋体" w:hAnsi="宋体" w:eastAsia="宋体" w:cs="宋体"/>
+                <w:color w:val="000000"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="19"/>
+                <w:szCs w:val="19"/>
+                <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+                <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar"/>
+              </w:rPr>
+              <w:t>发起流程</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="2640C2AC">
+      <w:pPr>
+        <w:pStyle w:val="2"/>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>四、技术与非功能要求</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="308AE04E">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="6"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="7"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>技术栈</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="16EEDF08">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="1"/>
+          <w:numId w:val="7"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="1440"/>
+        </w:tabs>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>后端：Java + Spring Boot + MyBatis-Plus + MySQL</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="63AFD3FE">
+      <w:pPr>
+        <w:keepNext w:val="0"/>
+        <w:keepLines w:val="0"/>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="1"/>
+          <w:numId w:val="7"/>
+        </w:numPr>
+        <w:suppressLineNumbers w:val="0"/>
+        <w:pBdr>
+          <w:top w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:left w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:bottom w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+          <w:right w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:pBdr>
+        <w:tabs>
+          <w:tab w:val="left" w:pos="1440"/>
+        </w:tabs>
+        <w:spacing w:before="0" w:beforeAutospacing="0" w:after="0" w:afterAutospacing="0" w:line="288" w:lineRule="atLeast"/>
+        <w:ind w:left="0" w:right="0" w:hanging="360"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="19"/>
+          <w:szCs w:val="19"/>
+          <w:bdr w:val="none" w:color="auto" w:sz="0" w:space="0"/>
+        </w:rPr>
+        <w:t>前端：Vue 3</w:t>
+      </w:r>
+      <w:bookmarkStart w:id="0" w:name="_GoBack"/>
+      <w:bookmarkEnd w:id="0"/>
+    </w:p>
+    <w:p w14:paraId="61D69142"/>
+    <w:sectPr>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/>
+      <w:cols w:space="425" w:num="1"/>
+      <w:docGrid w:type="lines" w:linePitch="312" w:charSpace="0"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

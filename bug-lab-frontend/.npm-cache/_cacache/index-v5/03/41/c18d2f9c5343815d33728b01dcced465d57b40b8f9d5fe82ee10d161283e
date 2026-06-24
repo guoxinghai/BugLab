@@ -1,0 +1,2 @@
+
+b91474a90eab5acdb39786ee86bd329224660a44	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/fraction.js","integrity":null,"time":1782225115718,"size":"262","metadata":{"time":1782225115718,"url":"http://registry.npm.taobao.org/fraction.js","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/fraction.js"},"options":{"compress":true},"status":301}}

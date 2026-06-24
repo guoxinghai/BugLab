@@ -1,0 +1,2 @@
+
+baf08922a03f4a92c02a801687f472d95dd5d19b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@babel%2fparser","integrity":null,"time":1782225124814,"size":"262","metadata":{"time":1782225124814,"url":"http://registry.npm.taobao.org/@babel%2fparser","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:58 GMT","location":"https://registry.npmmirror.com/@babel%2fparser"},"options":{"compress":true},"status":301}}

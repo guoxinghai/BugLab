@@ -1,0 +1,2 @@
+
+384dcbf0bbbae8eb36bb738e06e864af82cefcdb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-transition","integrity":null,"time":1782225117958,"size":"262","metadata":{"time":1782225117958,"url":"http://registry.npm.taobao.org/d3-transition","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:51 GMT","location":"https://registry.npmmirror.com/d3-transition"},"options":{"compress":true},"status":301}}

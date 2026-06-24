@@ -1,0 +1,2 @@
+
+2568a6d544a583865a53909d8f5294c82b0939b7	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/muggle-string","integrity":null,"time":1782225126182,"size":"262","metadata":{"time":1782225126182,"url":"http://registry.npm.taobao.org/muggle-string","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/muggle-string"},"options":{"compress":true},"status":301}}

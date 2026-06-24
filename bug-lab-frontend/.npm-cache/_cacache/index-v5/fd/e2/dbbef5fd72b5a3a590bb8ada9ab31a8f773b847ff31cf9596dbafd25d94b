@@ -1,0 +1,2 @@
+
+2d08f0ca638e464f4528e88bca4ea246e6655967	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/esbuild","integrity":null,"time":1782225115183,"size":"262","metadata":{"time":1782225115183,"url":"http://registry.npm.taobao.org/esbuild","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/esbuild"},"options":{"compress":true},"status":301}}

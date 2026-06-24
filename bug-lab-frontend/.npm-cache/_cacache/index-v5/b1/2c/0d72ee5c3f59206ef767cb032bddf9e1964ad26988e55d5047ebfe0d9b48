@@ -1,0 +1,2 @@
+
+07ab06f187cdd51796392425bba5b060a3ba39c1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/readdirp","integrity":null,"time":1782225121050,"size":"262","metadata":{"time":1782225121050,"url":"http://registry.npm.taobao.org/readdirp","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/readdirp"},"options":{"compress":true},"status":301}}

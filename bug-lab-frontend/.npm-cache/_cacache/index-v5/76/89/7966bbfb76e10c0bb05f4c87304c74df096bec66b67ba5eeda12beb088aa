@@ -1,0 +1,2 @@
+
+cac4b5195faf97cc193637d93979cbc44177690f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/is-glob","integrity":null,"time":1782225117243,"size":"262","metadata":{"time":1782225117243,"url":"http://registry.npm.taobao.org/is-glob","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/is-glob"},"options":{"compress":true},"status":301}}

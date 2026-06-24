@@ -1,0 +1,2 @@
+
+86b654a10bc5d67a192f90b29d88d939cd9fd7e1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2flinux-mips64el","integrity":null,"time":1782225123454,"size":"262","metadata":{"time":1782225123454,"url":"http://registry.npm.taobao.org/@esbuild%2flinux-mips64el","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2flinux-mips64el"},"options":{"compress":true},"status":301}}

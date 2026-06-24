@@ -1,0 +1,2 @@
+
+80356e3b0ff804a9be84c1ba113f66d989fb0039	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/sass","integrity":null,"time":1782225112416,"size":"262","metadata":{"time":1782225112416,"url":"http://registry.npm.taobao.org/sass","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:45 GMT","location":"https://registry.npmmirror.com/sass"},"options":{"compress":true},"status":301}}

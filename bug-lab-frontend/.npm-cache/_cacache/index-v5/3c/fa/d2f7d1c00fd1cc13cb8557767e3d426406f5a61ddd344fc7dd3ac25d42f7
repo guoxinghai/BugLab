@@ -1,0 +1,2 @@
+
+024975a200fed9cfd9e35fe790df9f25ab10a07a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-timer","integrity":null,"time":1782225119415,"size":"262","metadata":{"time":1782225119415,"url":"http://registry.npm.taobao.org/d3-timer","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/d3-timer"},"options":{"compress":true},"status":301}}

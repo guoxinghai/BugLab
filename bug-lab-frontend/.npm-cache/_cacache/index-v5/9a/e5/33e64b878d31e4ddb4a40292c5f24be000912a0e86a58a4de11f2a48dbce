@@ -1,0 +1,2 @@
+
+f4a6f7ed9566f69f2f7adf2beddfe79d590c9b54	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/sucrase","integrity":null,"time":1782225117546,"size":"262","metadata":{"time":1782225117546,"url":"http://registry.npm.taobao.org/sucrase","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/sucrase"},"options":{"compress":true},"status":301}}

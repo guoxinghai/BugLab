@@ -1,0 +1,2 @@
+
+75ca4390b87778b9fc7553ba9e4269d109e492cc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/element-plus","integrity":null,"time":1782225107025,"size":"262","metadata":{"time":1782225107024,"url":"http://registry.npm.taobao.org/element-plus","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:40 GMT","location":"https://registry.npmmirror.com/element-plus"},"options":{"compress":true},"status":301}}

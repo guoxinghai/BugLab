@@ -1,0 +1,2 @@
+
+875539a95baba1429f98d0fb114ab46be1353a41	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/stylus","integrity":null,"time":1782225112726,"size":"262","metadata":{"time":1782225112726,"url":"http://registry.npm.taobao.org/stylus","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:46 GMT","location":"https://registry.npmmirror.com/stylus"},"options":{"compress":true},"status":301}}

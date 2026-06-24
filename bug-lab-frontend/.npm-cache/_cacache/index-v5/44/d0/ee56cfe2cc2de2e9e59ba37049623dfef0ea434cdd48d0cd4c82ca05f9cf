@@ -1,0 +1,2 @@
+
+2d2bc5cb0eb3d8e3e320342f8825f9af0ee1ff92	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@nodelib%2ffs.scandir","integrity":null,"time":1782225121975,"size":"262","metadata":{"time":1782225121975,"url":"http://registry.npm.taobao.org/@nodelib%2ffs.scandir","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:55 GMT","location":"https://registry.npmmirror.com/@nodelib%2ffs.scandir"},"options":{"compress":true},"status":301}}

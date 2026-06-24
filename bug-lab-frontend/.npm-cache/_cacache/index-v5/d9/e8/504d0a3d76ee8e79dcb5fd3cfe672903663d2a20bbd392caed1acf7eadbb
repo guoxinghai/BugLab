@@ -1,0 +1,2 @@
+
+095b5da19d418411bf3cfdf2681173ca26ac2eba	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2ffreebsd-x64","integrity":null,"time":1782225123388,"size":"262","metadata":{"time":1782225123387,"url":"http://registry.npm.taobao.org/@esbuild%2ffreebsd-x64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2ffreebsd-x64"},"options":{"compress":true},"status":301}}

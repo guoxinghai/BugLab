@@ -1,0 +1,2 @@
+
+e36b12fcc5bd1ce2aec6e9dd458d2544814d2329	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/dayjs","integrity":null,"time":1782225116767,"size":"262","metadata":{"time":1782225116767,"url":"http://registry.npm.taobao.org/dayjs","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/dayjs"},"options":{"compress":true},"status":301}}

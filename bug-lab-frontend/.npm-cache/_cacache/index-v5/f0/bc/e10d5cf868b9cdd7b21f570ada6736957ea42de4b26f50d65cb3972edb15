@@ -1,0 +1,2 @@
+
+d2cd0be782ff76e9c0a9f64692a9a9fcb0e077c7	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/browserslist","integrity":null,"time":1782225115696,"size":"262","metadata":{"time":1782225115695,"url":"http://registry.npm.taobao.org/browserslist","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/browserslist"},"options":{"compress":true},"status":301}}

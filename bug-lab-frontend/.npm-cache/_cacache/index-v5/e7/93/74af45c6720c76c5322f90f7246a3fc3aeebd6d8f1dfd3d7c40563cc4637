@@ -1,0 +1,2 @@
+
+9314d65673c5a9ff74862b9ddad65f142eed862e	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/form-data","integrity":null,"time":1782225115908,"size":"262","metadata":{"time":1782225115908,"url":"http://registry.npm.taobao.org/form-data","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/form-data"},"options":{"compress":true},"status":301}}

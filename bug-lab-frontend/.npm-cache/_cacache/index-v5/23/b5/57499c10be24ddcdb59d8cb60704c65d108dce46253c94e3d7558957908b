@@ -1,0 +1,2 @@
+
+837697850ab2139f9a4d048ef79c8a9f28d8fd73	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/commander","integrity":null,"time":1782225121385,"size":"262","metadata":{"time":1782225121385,"url":"http://registry.npm.taobao.org/commander","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/commander"},"options":{"compress":true},"status":301}}

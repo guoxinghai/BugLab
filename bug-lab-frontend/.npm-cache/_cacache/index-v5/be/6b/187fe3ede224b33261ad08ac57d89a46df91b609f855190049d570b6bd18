@@ -1,0 +1,2 @@
+
+c755d1db470a7427e9984aefacf6943c70d2974f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/run-parallel","integrity":null,"time":1782225122065,"size":"262","metadata":{"time":1782225122065,"url":"http://registry.npm.taobao.org/run-parallel","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:55 GMT","location":"https://registry.npmmirror.com/run-parallel"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+28c0b3b5d4d62262ca16370c854d03e2f82673dc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2fandroid-arm","integrity":null,"time":1782225123243,"size":"262","metadata":{"time":1782225123243,"url":"http://registry.npm.taobao.org/@esbuild%2fandroid-arm","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2fandroid-arm"},"options":{"compress":true},"status":301}}

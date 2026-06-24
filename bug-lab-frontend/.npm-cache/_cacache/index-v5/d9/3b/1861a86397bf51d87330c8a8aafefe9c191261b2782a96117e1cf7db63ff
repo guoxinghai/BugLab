@@ -1,0 +1,2 @@
+
+c87524073b5183ab37440ecc5ea1e592bac14472	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/lodash-es","integrity":null,"time":1782225116873,"size":"262","metadata":{"time":1782225116873,"url":"http://registry.npm.taobao.org/lodash-es","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/lodash-es"},"options":{"compress":true},"status":301}}

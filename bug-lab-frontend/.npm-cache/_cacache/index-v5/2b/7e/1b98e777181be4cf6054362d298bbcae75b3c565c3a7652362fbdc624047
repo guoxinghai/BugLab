@@ -1,0 +1,2 @@
+
+43a96d6c3732d0d7082c34d9ed354570174b309e	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@rollup%2frollup-linux-loong64-musl","integrity":null,"time":1782225124280,"size":"262","metadata":{"time":1782225124280,"url":"http://registry.npm.taobao.org/@rollup%2frollup-linux-loong64-musl","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-musl"},"options":{"compress":true},"status":301}}

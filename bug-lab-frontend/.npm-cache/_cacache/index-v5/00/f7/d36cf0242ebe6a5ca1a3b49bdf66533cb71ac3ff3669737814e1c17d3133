@@ -1,0 +1,2 @@
+
+b57bdc0e6d9a299c7ea8fca0cb0df0a6590128df	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/jiti","integrity":null,"time":1782225117341,"size":"262","metadata":{"time":1782225117341,"url":"http://registry.npm.taobao.org/jiti","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/jiti"},"options":{"compress":true},"status":301}}

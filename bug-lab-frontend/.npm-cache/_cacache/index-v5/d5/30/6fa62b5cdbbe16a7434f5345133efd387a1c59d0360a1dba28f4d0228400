@@ -1,0 +1,2 @@
+
+2cedcd8e5a5e5fd74389576596abfc9e7b48df97	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2fdarwin-arm64","integrity":null,"time":1782225123244,"size":"262","metadata":{"time":1782225123244,"url":"http://registry.npm.taobao.org/@esbuild%2fdarwin-arm64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2fdarwin-arm64"},"options":{"compress":true},"status":301}}

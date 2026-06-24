@@ -1,0 +1,2 @@
+
+5908921954570639aa670131487b7338ddafbf77	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/minimatch","integrity":null,"time":1782225126075,"size":"262","metadata":{"time":1782225126075,"url":"http://registry.npm.taobao.org/minimatch","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/minimatch"},"options":{"compress":true},"status":301}}

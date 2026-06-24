@@ -1,0 +1,2 @@
+
+dc9132ef4708593ac5fbc3ce52f3c99dcdabf639	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/asynckit","integrity":null,"time":1782225119114,"size":"262","metadata":{"time":1782225119114,"url":"http://registry.npm.taobao.org/asynckit","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/asynckit"},"options":{"compress":true},"status":301}}

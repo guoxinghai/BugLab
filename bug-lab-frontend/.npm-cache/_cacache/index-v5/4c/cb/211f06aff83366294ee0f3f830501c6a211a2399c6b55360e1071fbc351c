@@ -1,0 +1,2 @@
+
+94aa209ef2b68003d09d8a663b5a3328fe549dfc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/lucide-vue-next","integrity":null,"time":1782225107715,"size":"262","metadata":{"time":1782225107715,"url":"http://registry.npm.taobao.org/lucide-vue-next","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:41 GMT","location":"https://registry.npmmirror.com/lucide-vue-next"},"options":{"compress":true},"status":301}}

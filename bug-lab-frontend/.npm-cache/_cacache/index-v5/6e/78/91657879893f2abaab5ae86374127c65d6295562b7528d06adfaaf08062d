@@ -1,0 +1,2 @@
+
+f2f8206c50c7c4352054eaf184bec692b799ff3f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/vue-component-type-helpers","integrity":null,"time":1782225116955,"size":"262","metadata":{"time":1782225116955,"url":"http://registry.npm.taobao.org/vue-component-type-helpers","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/vue-component-type-helpers"},"options":{"compress":true},"status":301}}

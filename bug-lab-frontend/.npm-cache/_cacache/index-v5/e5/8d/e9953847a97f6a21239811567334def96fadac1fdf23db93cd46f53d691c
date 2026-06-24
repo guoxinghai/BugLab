@@ -1,0 +1,2 @@
+
+e0b13d18426654c425ef433afdadf55c022e3f12	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2fsunos-x64","integrity":null,"time":1782225123689,"size":"262","metadata":{"time":1782225123689,"url":"http://registry.npm.taobao.org/@esbuild%2fsunos-x64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@esbuild%2fsunos-x64"},"options":{"compress":true},"status":301}}

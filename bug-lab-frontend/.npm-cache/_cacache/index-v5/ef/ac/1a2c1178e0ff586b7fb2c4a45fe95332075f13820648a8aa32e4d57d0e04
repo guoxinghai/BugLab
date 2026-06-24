@@ -1,0 +1,2 @@
+
+77a298c74024ad52c90ab8f534c0df065481adec	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/mime-types","integrity":null,"time":1782225119106,"size":"262","metadata":{"time":1782225119105,"url":"http://registry.npm.taobao.org/mime-types","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/mime-types"},"options":{"compress":true},"status":301}}

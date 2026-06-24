@@ -1,0 +1,2 @@
+
+c9fac9cb492b53ecb5508fc1159362f826930d41	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/vscode-uri","integrity":null,"time":1782225126062,"size":"262","metadata":{"time":1782225126062,"url":"http://registry.npm.taobao.org/vscode-uri","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/vscode-uri"},"options":{"compress":true},"status":301}}

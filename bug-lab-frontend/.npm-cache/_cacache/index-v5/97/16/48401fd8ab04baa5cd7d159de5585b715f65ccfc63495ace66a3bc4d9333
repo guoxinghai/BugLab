@@ -1,0 +1,2 @@
+
+02c3aca652aecab8cceb4ed6d7adf389a1dfb8c4	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2flinux-loong64","integrity":null,"time":1782225123453,"size":"262","metadata":{"time":1782225123453,"url":"http://registry.npm.taobao.org/@esbuild%2flinux-loong64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2flinux-loong64"},"options":{"compress":true},"status":301}}

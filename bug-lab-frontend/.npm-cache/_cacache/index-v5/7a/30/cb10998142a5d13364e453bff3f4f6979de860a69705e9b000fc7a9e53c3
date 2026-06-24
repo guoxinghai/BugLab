@@ -1,0 +1,2 @@
+
+1728d6d0c72cd0bbb7461eef689cc70c73d174d6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@floating-ui%2fcore","integrity":null,"time":1782225119725,"size":"262","metadata":{"time":1782225119725,"url":"http://registry.npm.taobao.org/@floating-ui%2fcore","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:53 GMT","location":"https://registry.npmmirror.com/@floating-ui%2fcore"},"options":{"compress":true},"status":301}}

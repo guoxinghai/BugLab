@@ -1,0 +1,2 @@
+
+fee6fcc9977be4f9379c68e3fda9756a3bd2479d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/memoize-one","integrity":null,"time":1782225116934,"size":"262","metadata":{"time":1782225116934,"url":"http://registry.npm.taobao.org/memoize-one","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/memoize-one"},"options":{"compress":true},"status":301}}

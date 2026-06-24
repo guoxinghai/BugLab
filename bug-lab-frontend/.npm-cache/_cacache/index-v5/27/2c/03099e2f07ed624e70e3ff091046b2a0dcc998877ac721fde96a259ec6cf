@@ -1,0 +1,2 @@
+
+380dc2c441562bb75276c526c7b1d64b80f1cc22	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@volar%2fsource-map","integrity":null,"time":1782225126484,"size":"262","metadata":{"time":1782225126484,"url":"http://registry.npm.taobao.org/@volar%2fsource-map","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/@volar%2fsource-map"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+c0c26855c35b230ffbb75bbf0e31f26661b6432b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-drag","integrity":null,"time":1782225115410,"size":"262","metadata":{"time":1782225115410,"url":"http://registry.npm.taobao.org/d3-drag","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/d3-drag"},"options":{"compress":true},"status":301}}

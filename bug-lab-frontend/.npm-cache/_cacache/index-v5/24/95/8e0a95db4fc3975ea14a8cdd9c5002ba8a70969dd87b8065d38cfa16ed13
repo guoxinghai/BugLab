@@ -1,0 +1,2 @@
+
+27a9a2905576da42e2dc088e0afb08d99c6f6df6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/thenify-all","integrity":null,"time":1782225122656,"size":"262","metadata":{"time":1782225122656,"url":"http://registry.npm.taobao.org/thenify-all","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/thenify-all"},"options":{"compress":true},"status":301}}

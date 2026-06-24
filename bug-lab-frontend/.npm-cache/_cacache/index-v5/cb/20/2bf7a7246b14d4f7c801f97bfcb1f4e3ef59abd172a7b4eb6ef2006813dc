@@ -1,0 +1,2 @@
+
+c39703afe0cc95d6970c47f19bb109b1e1c0acc5	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/vue-tsc","integrity":null,"time":1782225113345,"size":"262","metadata":{"time":1782225113345,"url":"http://registry.npm.taobao.org/vue-tsc","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:46 GMT","location":"https://registry.npmmirror.com/vue-tsc"},"options":{"compress":true},"status":301}}

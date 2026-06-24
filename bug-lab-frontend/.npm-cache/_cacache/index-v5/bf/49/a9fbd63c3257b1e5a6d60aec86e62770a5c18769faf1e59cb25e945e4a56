@@ -1,0 +1,2 @@
+
+a814cde5c14019271aeb887ea0c36a4e8bb93268	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/lightningcss","integrity":null,"time":1782225112285,"size":"262","metadata":{"time":1782225112285,"url":"http://registry.npm.taobao.org/lightningcss","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:45 GMT","location":"https://registry.npmmirror.com/lightningcss"},"options":{"compress":true},"status":301}}

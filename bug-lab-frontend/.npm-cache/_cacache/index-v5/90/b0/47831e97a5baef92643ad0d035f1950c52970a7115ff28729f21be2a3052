@@ -1,0 +1,2 @@
+
+721e14db8c308b1188f33b2654b59e1302b55051	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/postcss-selector-parser","integrity":null,"time":1782225117468,"size":"262","metadata":{"time":1782225117468,"url":"http://registry.npm.taobao.org/postcss-selector-parser","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/postcss-selector-parser"},"options":{"compress":true},"status":301}}

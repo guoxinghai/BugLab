@@ -1,0 +1,2 @@
+
+e5f9939139181fdf44d9f1a06b140fccafb33b19	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/de-indent","integrity":null,"time":1782225126866,"size":"262","metadata":{"time":1782225126866,"url":"http://registry.npm.taobao.org/de-indent","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:32:00 GMT","location":"https://registry.npmmirror.com/de-indent"},"options":{"compress":true},"status":301}}

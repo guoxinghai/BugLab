@@ -1,0 +1,2 @@
+
+16b8d99e94b9c136619cc5162824d7fbf3dd1e84	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/es-set-tostringtag","integrity":null,"time":1782225119115,"size":"262","metadata":{"time":1782225119115,"url":"http://registry.npm.taobao.org/es-set-tostringtag","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/es-set-tostringtag"},"options":{"compress":true},"status":301}}

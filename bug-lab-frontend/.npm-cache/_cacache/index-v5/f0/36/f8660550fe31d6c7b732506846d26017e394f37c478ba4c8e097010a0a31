@@ -1,0 +1,2 @@
+
+95cc3dc990471259ae733c7d7b18b6df8bb487e6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-selection","integrity":null,"time":1782225115597,"size":"262","metadata":{"time":1782225115597,"url":"http://registry.npm.taobao.org/d3-selection","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/d3-selection"},"options":{"compress":true},"status":301}}

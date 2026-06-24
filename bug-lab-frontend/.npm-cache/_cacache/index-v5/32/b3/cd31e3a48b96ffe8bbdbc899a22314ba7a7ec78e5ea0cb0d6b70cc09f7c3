@@ -1,0 +1,2 @@
+
+57e943a15e7816c58fdd7fedc9813bed2d5aeb10	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2flinux-ppc64","integrity":null,"time":1782225123565,"size":"262","metadata":{"time":1782225123564,"url":"http://registry.npm.taobao.org/@esbuild%2flinux-ppc64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2flinux-ppc64"},"options":{"compress":true},"status":301}}

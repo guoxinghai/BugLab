@@ -1,0 +1,2 @@
+
+a2ab9ad8413e580b78afec6fba2ef9182246bc4b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/get-intrinsic","integrity":null,"time":1782225119901,"size":"262","metadata":{"time":1782225119901,"url":"http://registry.npm.taobao.org/get-intrinsic","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:53 GMT","location":"https://registry.npmmirror.com/get-intrinsic"},"options":{"compress":true},"status":301}}

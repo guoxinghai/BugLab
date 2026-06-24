@@ -1,0 +1,2 @@
+
+06f3ba0c03d7404147ffe2691c163516c581140f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/chokidar","integrity":null,"time":1782225117136,"size":"262","metadata":{"time":1782225117136,"url":"http://registry.npm.taobao.org/chokidar","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/chokidar"},"options":{"compress":true},"status":301}}

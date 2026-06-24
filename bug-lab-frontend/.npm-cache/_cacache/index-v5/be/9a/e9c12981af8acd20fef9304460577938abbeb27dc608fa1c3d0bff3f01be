@@ -1,0 +1,2 @@
+
+ab6a4b9cfbdff082dcf135946e4b9a4312a2c935	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/tailwindcss","integrity":null,"time":1782225113565,"size":"262","metadata":{"time":1782225113565,"url":"http://registry.npm.taobao.org/tailwindcss","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:47 GMT","location":"https://registry.npmmirror.com/tailwindcss"},"options":{"compress":true},"status":301}}

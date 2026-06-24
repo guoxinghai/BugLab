@@ -1,0 +1,2 @@
+
+eff3e92b136917de4236713485347e2e56547512	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2fopenbsd-x64","integrity":null,"time":1782225123671,"size":"262","metadata":{"time":1782225123671,"url":"http://registry.npm.taobao.org/@esbuild%2fopenbsd-x64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@esbuild%2fopenbsd-x64"},"options":{"compress":true},"status":301}}

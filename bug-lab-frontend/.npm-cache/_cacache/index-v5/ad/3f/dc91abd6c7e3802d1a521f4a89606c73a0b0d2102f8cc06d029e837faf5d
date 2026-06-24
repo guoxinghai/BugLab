@@ -1,0 +1,2 @@
+
+43f6e08858d755314b3f0150d288522fff08d921	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/escalade","integrity":null,"time":1782225119294,"size":"262","metadata":{"time":1782225119294,"url":"http://registry.npm.taobao.org/escalade","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/escalade"},"options":{"compress":true},"status":301}}

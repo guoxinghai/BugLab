@@ -1,0 +1,2 @@
+
+e8fd00980c95810d72a998dd6bdd9560e9f8b005	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/alien-signals","integrity":null,"time":1782225126075,"size":"262","metadata":{"time":1782225126075,"url":"http://registry.npm.taobao.org/alien-signals","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/alien-signals"},"options":{"compress":true},"status":301}}

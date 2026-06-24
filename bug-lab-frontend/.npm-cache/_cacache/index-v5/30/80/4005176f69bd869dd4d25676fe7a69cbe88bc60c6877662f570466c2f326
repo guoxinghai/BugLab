@@ -1,0 +1,2 @@
+
+8b65ab90b4b826e967308c085562d8b1cbca6ce5	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/path-browserify","integrity":null,"time":1782225126062,"size":"262","metadata":{"time":1782225126062,"url":"http://registry.npm.taobao.org/path-browserify","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:59 GMT","location":"https://registry.npmmirror.com/path-browserify"},"options":{"compress":true},"status":301}}

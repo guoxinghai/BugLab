@@ -1,0 +1,2 @@
+
+20f3efc59e37c993fba8e338785b063ca0abb66b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2flinux-arm","integrity":null,"time":1782225123452,"size":"262","metadata":{"time":1782225123452,"url":"http://registry.npm.taobao.org/@esbuild%2flinux-arm","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2flinux-arm"},"options":{"compress":true},"status":301}}

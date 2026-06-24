@@ -1,0 +1,2 @@
+
+7fa6f2d61decf118e72567cf9d8848f8afc0d4a1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/normalize-wheel-es","integrity":null,"time":1782225116955,"size":"262","metadata":{"time":1782225116955,"url":"http://registry.npm.taobao.org/normalize-wheel-es","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/normalize-wheel-es"},"options":{"compress":true},"status":301}}

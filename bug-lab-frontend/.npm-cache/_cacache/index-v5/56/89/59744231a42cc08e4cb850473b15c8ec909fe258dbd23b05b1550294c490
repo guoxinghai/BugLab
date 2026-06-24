@@ -1,0 +1,2 @@
+
+ed6dfd3bb20447eedcf06ff5f056d4a61182813c	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/rollup","integrity":null,"time":1782225115183,"size":"262","metadata":{"time":1782225115183,"url":"http://registry.npm.taobao.org/rollup","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/rollup"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+7be35801b66359afc2fdf53fdb7d6cdb3190e8bc	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@sxzz%2fpopperjs-es","integrity":null,"time":1782225116692,"size":"262","metadata":{"time":1782225116692,"url":"http://registry.npm.taobao.org/@sxzz%2fpopperjs-es","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/@sxzz%2fpopperjs-es"},"options":{"compress":true},"status":301}}

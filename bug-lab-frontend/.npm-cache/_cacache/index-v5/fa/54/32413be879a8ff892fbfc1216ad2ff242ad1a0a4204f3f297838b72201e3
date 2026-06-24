@@ -1,0 +1,2 @@
+
+d08ff91cbb3db0978b88f24115adbb39de2af1e1	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2flinux-s390x","integrity":null,"time":1782225123660,"size":"262","metadata":{"time":1782225123660,"url":"http://registry.npm.taobao.org/@esbuild%2flinux-s390x","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@esbuild%2flinux-s390x"},"options":{"compress":true},"status":301}}

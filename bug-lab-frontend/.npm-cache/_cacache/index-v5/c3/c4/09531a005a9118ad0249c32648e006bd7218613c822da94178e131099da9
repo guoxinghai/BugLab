@@ -1,0 +1,2 @@
+
+b48af15b51c5e8135cd9330f789cda89b93068d6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/dunder-proto","integrity":null,"time":1782225120336,"size":"262","metadata":{"time":1782225120336,"url":"http://registry.npm.taobao.org/dunder-proto","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:53 GMT","location":"https://registry.npmmirror.com/dunder-proto"},"options":{"compress":true},"status":301}}

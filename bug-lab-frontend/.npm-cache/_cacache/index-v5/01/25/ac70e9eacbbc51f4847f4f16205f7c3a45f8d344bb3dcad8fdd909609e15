@@ -1,0 +1,2 @@
+
+c7262e739b1b37c3024527847420b06bcf31dffb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/pirates","integrity":null,"time":1782225121440,"size":"262","metadata":{"time":1782225121440,"url":"http://registry.npm.taobao.org/pirates","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/pirates"},"options":{"compress":true},"status":301}}

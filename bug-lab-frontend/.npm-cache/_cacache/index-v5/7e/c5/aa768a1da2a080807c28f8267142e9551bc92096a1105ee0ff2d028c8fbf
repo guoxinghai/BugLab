@@ -1,0 +1,2 @@
+
+020949b1bb76e7b3ff2b5d448b83e6230250a524	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/util-deprecate","integrity":null,"time":1782225121262,"size":"262","metadata":{"time":1782225121262,"url":"http://registry.npm.taobao.org/util-deprecate","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/util-deprecate"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+c002899ec62a14e4f5d760ed3a01c1d7b982e560	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/he","integrity":null,"time":1782225126866,"size":"262","metadata":{"time":1782225126866,"url":"http://registry.npm.taobao.org/he","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:32:00 GMT","location":"https://registry.npmmirror.com/he"},"options":{"compress":true},"status":301}}

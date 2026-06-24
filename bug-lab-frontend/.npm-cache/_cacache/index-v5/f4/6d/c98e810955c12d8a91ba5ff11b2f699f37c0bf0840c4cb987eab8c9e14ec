@@ -1,0 +1,2 @@
+
+3f94131f45eff1d475cb8ace7e913c530a1d6d0f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/async-validator","integrity":null,"time":1782225116748,"size":"262","metadata":{"time":1782225116748,"url":"http://registry.npm.taobao.org/async-validator","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/async-validator"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+4549252ca4b43d57ba90e8b92753d675a97a3974	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/braces","integrity":null,"time":1782225121052,"size":"262","metadata":{"time":1782225121052,"url":"http://registry.npm.taobao.org/braces","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/braces"},"options":{"compress":true},"status":301}}

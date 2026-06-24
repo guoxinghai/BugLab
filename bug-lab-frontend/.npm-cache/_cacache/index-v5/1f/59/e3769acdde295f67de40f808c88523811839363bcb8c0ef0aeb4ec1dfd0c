@@ -1,0 +1,2 @@
+
+3b5a676a7999a0684a9fb54c2f50521030a1919a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/lilconfig","integrity":null,"time":1782225117340,"size":"262","metadata":{"time":1782225117340,"url":"http://registry.npm.taobao.org/lilconfig","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/lilconfig"},"options":{"compress":true},"status":301}}

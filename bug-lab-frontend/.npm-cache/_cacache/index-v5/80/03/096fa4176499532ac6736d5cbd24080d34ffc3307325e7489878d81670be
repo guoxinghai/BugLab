@@ -1,0 +1,2 @@
+
+1f56e1eaa0a7a0d14e91ee92978d45d7abf2ad96	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@vue%2fruntime-core","integrity":null,"time":1782225125008,"size":"262","metadata":{"time":1782225125008,"url":"http://registry.npm.taobao.org/@vue%2fruntime-core","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:58 GMT","location":"https://registry.npmmirror.com/@vue%2fruntime-core"},"options":{"compress":true},"status":301}}

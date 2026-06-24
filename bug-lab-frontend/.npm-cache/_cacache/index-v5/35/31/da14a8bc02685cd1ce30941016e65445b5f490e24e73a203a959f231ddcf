@@ -1,0 +1,2 @@
+
+8873758c654dcb7c6c705ad5b0e1299c7211020d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/https-proxy-agent","integrity":null,"time":1782225116031,"size":"262","metadata":{"time":1782225116031,"url":"http://registry.npm.taobao.org/https-proxy-agent","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/https-proxy-agent"},"options":{"compress":true},"status":301}}

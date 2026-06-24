@@ -1,0 +1,2 @@
+
+dcaff21de77671c87e911076178ea5434ef8289e	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2fandroid-x64","integrity":null,"time":1782225123244,"size":"262","metadata":{"time":1782225123244,"url":"http://registry.npm.taobao.org/@esbuild%2fandroid-x64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2fandroid-x64"},"options":{"compress":true},"status":301}}

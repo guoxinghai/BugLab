@@ -1,0 +1,2 @@
+
+b24c73231ababcc2465acd8e5124aa20c253ba21	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/nanoid","integrity":null,"time":1782225115906,"size":"262","metadata":{"time":1782225115906,"url":"http://registry.npm.taobao.org/nanoid","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/nanoid"},"options":{"compress":true},"status":301}}

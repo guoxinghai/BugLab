@@ -1,0 +1,2 @@
+
+94867763edaf53a9656e0460f57b059f80886c7a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/object-assign","integrity":null,"time":1782225122656,"size":"262","metadata":{"time":1782225122656,"url":"http://registry.npm.taobao.org/object-assign","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/object-assign"},"options":{"compress":true},"status":301}}

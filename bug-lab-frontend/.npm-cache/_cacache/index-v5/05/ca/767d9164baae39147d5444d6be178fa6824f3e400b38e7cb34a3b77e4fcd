@@ -1,0 +1,2 @@
+
+838dc75202d4e4227e9d48f3921f6a7475e1b884	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@vue%2fcomposition-api","integrity":null,"time":1782225118262,"size":"262","metadata":{"time":1782225118262,"url":"http://registry.npm.taobao.org/@vue%2fcomposition-api","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:51 GMT","location":"https://registry.npmmirror.com/@vue%2fcomposition-api"},"options":{"compress":true},"status":301}}

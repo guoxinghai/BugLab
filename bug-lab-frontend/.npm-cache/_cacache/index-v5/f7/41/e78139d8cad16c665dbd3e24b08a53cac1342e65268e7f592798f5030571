@@ -1,0 +1,2 @@
+
+b8d97ea331ee7f83a4ff670a9904a1db0a279e2d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/less","integrity":null,"time":1782225112115,"size":"262","metadata":{"time":1782225112115,"url":"http://registry.npm.taobao.org/less","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:45 GMT","location":"https://registry.npmmirror.com/less"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+2af91bf0aac495ecd4abc99db08ad5c866a33038	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/fast-glob","integrity":null,"time":1782225117240,"size":"262","metadata":{"time":1782225117240,"url":"http://registry.npm.taobao.org/fast-glob","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/fast-glob"},"options":{"compress":true},"status":301}}

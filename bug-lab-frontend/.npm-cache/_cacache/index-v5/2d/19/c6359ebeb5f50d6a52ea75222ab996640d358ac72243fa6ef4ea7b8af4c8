@@ -1,0 +1,2 @@
+
+8342c5067f0f0ab938a353efa405f29390b47ded	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/is-binary-path","integrity":null,"time":1782225121054,"size":"262","metadata":{"time":1782225121054,"url":"http://registry.npm.taobao.org/is-binary-path","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/is-binary-path"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+81ec41a658be2a4587622e488494b047cb761b3f	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/agent-base","integrity":null,"time":1782225119115,"size":"262","metadata":{"time":1782225119115,"url":"http://registry.npm.taobao.org/agent-base","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/agent-base"},"options":{"compress":true},"status":301}}

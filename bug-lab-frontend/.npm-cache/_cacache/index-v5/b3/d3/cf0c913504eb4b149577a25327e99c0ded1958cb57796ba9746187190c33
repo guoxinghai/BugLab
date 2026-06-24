@@ -1,0 +1,2 @@
+
+b7ee9363f8a8ba1e7dc01e1dc1f6fafcd36b8b98	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/fastq","integrity":null,"time":1782225121975,"size":"262","metadata":{"time":1782225121975,"url":"http://registry.npm.taobao.org/fastq","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:55 GMT","location":"https://registry.npmmirror.com/fastq"},"options":{"compress":true},"status":301}}

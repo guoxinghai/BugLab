@@ -1,0 +1,2 @@
+
+bcdc559339a927308f9cbd2a80685031f66ab022	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@rollup%2frollup-linux-s390x-gnu","integrity":null,"time":1782225124308,"size":"262","metadata":{"time":1782225124308,"url":"http://registry.npm.taobao.org/@rollup%2frollup-linux-s390x-gnu","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu"},"options":{"compress":true},"status":301}}

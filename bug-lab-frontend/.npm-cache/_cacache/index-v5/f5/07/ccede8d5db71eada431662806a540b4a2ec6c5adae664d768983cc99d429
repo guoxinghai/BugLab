@@ -1,0 +1,2 @@
+
+50c4f0d5b1e98c996b4977974ec88375d51cf2fd	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/vue-demi","integrity":null,"time":1782225116974,"size":"262","metadata":{"time":1782225116974,"url":"http://registry.npm.taobao.org/vue-demi","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/vue-demi"},"options":{"compress":true},"status":301}}

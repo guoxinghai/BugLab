@@ -1,0 +1,2 @@
+
+af8efc9b930d3c8b5d24886ae14c695a8bd3b7cb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@nodelib%2ffs.stat","integrity":null,"time":1782225121051,"size":"262","metadata":{"time":1782225121051,"url":"http://registry.npm.taobao.org/@nodelib%2ffs.stat","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/@nodelib%2ffs.stat"},"options":{"compress":true},"status":301}}

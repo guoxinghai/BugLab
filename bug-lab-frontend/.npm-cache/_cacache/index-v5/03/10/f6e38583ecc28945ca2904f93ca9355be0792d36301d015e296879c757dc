@@ -1,0 +1,2 @@
+
+7df935be187f85430a5d2be0b09102ceecfab6b2	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/caniuse-lite","integrity":null,"time":1782225115697,"size":"262","metadata":{"time":1782225115697,"url":"http://registry.npm.taobao.org/caniuse-lite","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:49 GMT","location":"https://registry.npmmirror.com/caniuse-lite"},"options":{"compress":true},"status":301}}

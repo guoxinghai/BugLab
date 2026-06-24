@@ -1,0 +1,2 @@
+
+ea1d3b9003e20d7f1a7fb45b4dacdcf16d0e9b7b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/vite","integrity":null,"time":1782225108335,"size":"262","metadata":{"time":1782225108335,"url":"http://registry.npm.taobao.org/vite","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:41 GMT","location":"https://registry.npmmirror.com/vite"},"options":{"compress":true},"status":301}}

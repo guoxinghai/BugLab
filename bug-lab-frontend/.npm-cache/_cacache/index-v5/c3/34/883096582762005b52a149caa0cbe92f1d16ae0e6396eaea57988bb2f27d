@@ -1,0 +1,2 @@
+
+a2e86a2d86fc8cc124c47f1cc713ed9e50fdc02d	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@esbuild%2faix-ppc64","integrity":null,"time":1782225123242,"size":"262","metadata":{"time":1782225123242,"url":"http://registry.npm.taobao.org/@esbuild%2faix-ppc64","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:56 GMT","location":"https://registry.npmmirror.com/@esbuild%2faix-ppc64"},"options":{"compress":true},"status":301}}

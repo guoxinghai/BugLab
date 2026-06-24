@@ -1,0 +1,2 @@
+
+d3884b4346d2cb73d68501ec7b05b6c9b036c296	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@vitejs%2fplugin-vue","integrity":null,"time":1782225108145,"size":"262","metadata":{"time":1782225108145,"url":"http://registry.npm.taobao.org/@vitejs%2fplugin-vue","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:41 GMT","location":"https://registry.npmmirror.com/@vitejs%2fplugin-vue"},"options":{"compress":true},"status":301}}

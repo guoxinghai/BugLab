@@ -1,0 +1,2 @@
+
+cc57e9a29878bfa587edf1f8b2ad1791a77502fb	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/cssesc","integrity":null,"time":1782225121262,"size":"262","metadata":{"time":1782225121262,"url":"http://registry.npm.taobao.org/cssesc","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:54 GMT","location":"https://registry.npmmirror.com/cssesc"},"options":{"compress":true},"status":301}}

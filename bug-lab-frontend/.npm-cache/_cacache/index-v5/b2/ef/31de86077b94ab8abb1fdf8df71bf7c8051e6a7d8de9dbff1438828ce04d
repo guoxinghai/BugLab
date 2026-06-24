@@ -1,0 +1,2 @@
+
+cfc9cb8c669b933df0cc7d0062f766f453e9782a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/fsevents","integrity":null,"time":1782225115308,"size":"262","metadata":{"time":1782225115308,"url":"http://registry.npm.taobao.org/fsevents","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/fsevents"},"options":{"compress":true},"status":301}}

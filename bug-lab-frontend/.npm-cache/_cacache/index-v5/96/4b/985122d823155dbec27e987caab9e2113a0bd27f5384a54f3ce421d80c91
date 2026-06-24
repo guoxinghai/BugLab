@@ -1,0 +1,2 @@
+
+561612b7fd48f722e72893497df184d83a3a51f9	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/queue-microtask","integrity":null,"time":1782225122285,"size":"262","metadata":{"time":1782225122285,"url":"http://registry.npm.taobao.org/queue-microtask","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:55 GMT","location":"https://registry.npmmirror.com/queue-microtask"},"options":{"compress":true},"status":301}}

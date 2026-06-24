@@ -1,0 +1,2 @@
+
+ebf535d43a705a9ecc60f0cde4188ebb6b28a23b	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@ctrl%2ftinycolor","integrity":null,"time":1782225116691,"size":"262","metadata":{"time":1782225116691,"url":"http://registry.npm.taobao.org/@ctrl%2ftinycolor","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/@ctrl%2ftinycolor"},"options":{"compress":true},"status":301}}

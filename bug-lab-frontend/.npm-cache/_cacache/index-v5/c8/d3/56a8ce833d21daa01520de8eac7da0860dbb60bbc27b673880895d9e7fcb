@@ -1,0 +1,2 @@
+
+1e894e349c232e3bca5428dfdd61c7863aed3574	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/magic-string","integrity":null,"time":1782225124825,"size":"262","metadata":{"time":1782225124825,"url":"http://registry.npm.taobao.org/magic-string","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:58 GMT","location":"https://registry.npmmirror.com/magic-string"},"options":{"compress":true},"status":301}}

@@ -1,0 +1,2 @@
+
+359f608ec0ca47182411249d958d53c1f14e46a6	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@vueuse%2fcore","integrity":null,"time":1782225115389,"size":"262","metadata":{"time":1782225115389,"url":"http://registry.npm.taobao.org/@vueuse%2fcore","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:48 GMT","location":"https://registry.npmmirror.com/@vueuse%2fcore"},"options":{"compress":true},"status":301}}

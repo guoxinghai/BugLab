@@ -1,0 +1,2 @@
+
+c01808824a1485594e1210a575632cc159111c38	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@vue%2fdevtools-api","integrity":null,"time":1782225116956,"size":"262","metadata":{"time":1782225116956,"url":"http://registry.npm.taobao.org/@vue%2fdevtools-api","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:50 GMT","location":"https://registry.npmmirror.com/@vue%2fdevtools-api"},"options":{"compress":true},"status":301}}

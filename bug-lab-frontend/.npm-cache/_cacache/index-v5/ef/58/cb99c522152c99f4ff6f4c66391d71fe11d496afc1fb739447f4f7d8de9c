@@ -1,0 +1,2 @@
+
+2b3a0eb42bc8ec461330346b2f5ce98372ea850a	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/@rollup%2frollup-win32-arm64-msvc","integrity":null,"time":1782225123895,"size":"262","metadata":{"time":1782225123895,"url":"http://registry.npm.taobao.org/@rollup%2frollup-win32-arm64-msvc","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:57 GMT","location":"https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc"},"options":{"compress":true},"status":301}}

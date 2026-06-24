@@ -1,0 +1,2 @@
+
+e6ad858ec2621c98a30435c777e87c85522a1e22	{"key":"make-fetch-happen:request-cache:http://registry.npm.taobao.org/d3-ease","integrity":null,"time":1782225119414,"size":"262","metadata":{"time":1782225119414,"url":"http://registry.npm.taobao.org/d3-ease","reqHeaders":{"accept":"application/json"},"resHeaders":{"content-type":"text/html","date":"Tue, 23 Jun 2026 14:31:52 GMT","location":"https://registry.npmmirror.com/d3-ease"},"options":{"compress":true},"status":301}}
