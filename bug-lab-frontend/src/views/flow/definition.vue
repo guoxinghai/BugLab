@@ -21,7 +21,7 @@
       </el-table-column>
       <el-table-column label="操作" width="300">
         <template #default="{ row }">
-          <el-button size="small" @click="showDesigner(row)">设计流程</el-button>
+          <el-button size="small" type="success" @click="handleDownload(row)">下载信息</el-button>
           <el-button v-if="row.status === 0" size="small" type="primary" @click="handlePublish(row.id)">上线</el-button>
           <el-button size="small" @click="showEditDialog(row)">编辑</el-button>
           <el-button size="small" type="danger" @click="handleDelete(row.id)">删除</el-button>
@@ -228,6 +228,52 @@ const handlePublish = async (id: number) => {
     ElMessage.success('上线成功')
     loadFlows()
   }
+}
+
+const handleDownload = async (row: any) => {
+  const res: any = await getFlowNodes(row.id)
+  if (res.code !== 200) {
+    ElMessage.error('获取流程信息失败')
+    return
+  }
+  const fields: any[] = res.data.fields || []
+  const nodes: any[] = res.data.nodes || []
+
+  // 构建节点描述
+  const nodeDesc = nodes.map((n, i) => ({
+    顺序: i + 1,
+    节点名称: n.nodeName,
+    节点类型: nodeRoleMap[n.nodeType] || n.nodeType
+  }))
+
+  // 构建流转关系描述
+  const flowPath: string[] = []
+  const nodeNames = nodes.map(n => n.nodeName)
+  for (let i = 0; i < nodeNames.length - 1; i++) {
+    flowPath.push(`${nodeNames[i]} → ${nodeNames[i + 1]}`)
+  }
+
+  const jsonData = {
+    流程名称: row.flowName,
+    流程状态: row.status === 1 ? '已上线' : '草稿',
+    流程ID: row.id,
+    表单字段: fields.map(f => ({
+      字段名称: f.fieldName,
+      字段类型: f.fieldType === 'text' ? '文本' : f.fieldType === 'date' ? '日期' : f.fieldType === 'textarea' ? '多行文本' : f.fieldType
+    })),
+    流程节点: nodeDesc,
+    流转关系: flowPath,
+    流程说明: `该流程共 ${nodes.length} 个节点，流转顺序为：${nodeNames.join(' → ')}`
+  }
+
+  const blob = new Blob([JSON.stringify(jsonData, null, 2)], { type: 'application/json' })
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = `流程-${row.flowName}.json`
+  a.click()
+  URL.revokeObjectURL(url)
+  ElMessage.success('下载成功')
 }
 
 const handleDelete = async (id: number) => {

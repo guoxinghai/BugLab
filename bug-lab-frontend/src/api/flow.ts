@@ -56,10 +56,26 @@ export const getFlowDetail = (id: number) => {
   return request.get(`/flow-instance/${id}/detail`)
 }
 
-export const approveFlow = (id: number, comment: string) => {
-  return request.post(`/flow-instance/${id}/approve`, { comment })
+export const approveFlow = (id: number, comment: string, formData?: Record<string, any>) => {
+  return request.post(`/flow-instance/${id}/approve`, { comment, formData })
 }
 
 export const rejectFlow = (id: number, comment: string) => {
   return request.post(`/flow-instance/${id}/reject`, { comment })
+}
+
+export const getAssignableUsers = (instanceId: number) => {
+  return request.get(`/flow-instance/${instanceId}/assignable-users`)
+}
+
+export const distributeFlow = (instanceId: number, data: { auditorIds: number[]; reviewerIds: number[] }) => {
+  return request.post(`/flow-instance/${instanceId}/distribute`, data)
+}
+
+export const getAllProcessingFlows = (params: { pageNum?: number; pageSize?: number; keyword?: string }) => {
+  return request.get('/flow-instance/admin/processing', { params })
+}
+
+export const deleteFlowInstance = (id: number) => {
+  return request.delete(`/flow-instance/admin/${id}`)
 }

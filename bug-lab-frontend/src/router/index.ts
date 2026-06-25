@@ -58,6 +58,18 @@ const routes: RouteRecordRaw[] = [
         meta: { title: '流程查询', requireAuth: true }
       },
       {
+        path: 'flow/admin',
+        name: 'FlowAdmin',
+        component: () => import('@/views/flow/admin.vue'),
+        meta: { title: '流程管理', requireAuth: true }
+      },
+      {
+        path: 'intro',
+        name: 'Intro',
+        component: () => import('@/views/intro/index.vue'),
+        meta: { title: '平台介绍', requireAuth: true }
+      },
+      {
         path: 'bug/list',
         name: 'Bug',
         component: () => import('@/views/bug/index.vue'),

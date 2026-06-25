@@ -52,14 +52,41 @@ public class FlowInstanceController {
     }
 
     @PostMapping("/{id}/approve")
-    public Result<Void> approve(@PathVariable Long id, @RequestBody Map<String, String> params,
+    public Result<Void> approve(@PathVariable Long id, @RequestBody Map<String, Object> params,
                                 @RequestHeader("Authorization") String token) {
-        return flowInstanceService.approve(id, params.get("comment"), token);
+        String comment = params.get("comment") != null ? params.get("comment").toString() : null;
+        @SuppressWarnings("unchecked")
+        Map<String, Object> formData = (Map<String, Object>) params.get("formData");
+        return flowInstanceService.approve(id, comment, formData, token);
     }
 
     @PostMapping("/{id}/reject")
     public Result<Void> reject(@PathVariable Long id, @RequestBody Map<String, String> params,
                                @RequestHeader("Authorization") String token) {
         return flowInstanceService.reject(id, params.get("comment"), token);
+    }
+
+    @GetMapping("/{id}/assignable-users")
+    public Result<Map<String, Object>> getAssignableUsers(@PathVariable Long id) {
+        return flowInstanceService.getAssignableUsers(id);
+    }
+
+    @PostMapping("/{id}/distribute")
+    public Result<Void> distribute(@PathVariable Long id, @RequestBody Map<String, Object> params,
+                                   @RequestHeader("Authorization") String token) {
+        return flowInstanceService.distribute(id, params, token);
+    }
+
+    @GetMapping("/admin/processing")
+    public Result<Map<String, Object>> getAllProcessingFlows(
+            @RequestParam(defaultValue = "1") Integer pageNum,
+            @RequestParam(defaultValue = "10") Integer pageSize,
+            @RequestParam(required = false) String keyword) {
+        return flowInstanceService.getAllProcessingFlows(pageNum, pageSize, keyword);
+    }
+
+    @DeleteMapping("/admin/{id}")
+    public Result<Void> deleteFlowInstance(@PathVariable Long id) {
+        return flowInstanceService.deleteFlowInstance(id);
     }
 }

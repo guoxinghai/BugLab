@@ -92,12 +92,15 @@ const userInfo = ref<any>(null)
 
 const activeMenu = computed(() => route.path)
 
+// sessionStorage 每个标签页独立，支持多标签页同时登录不同账号
+const storage = window.sessionStorage
+
 const menuList = ref<any[]>([])
 let isRefreshing = false
 
 // 从缓存恢复用户信息
 const restoreUserFromCache = () => {
-  const storedUser = localStorage.getItem('userInfo')
+  const storedUser = storage.getItem('userInfo')
   if (storedUser) {
     try {
       userInfo.value = JSON.parse(storedUser)
@@ -107,7 +110,7 @@ const restoreUserFromCache = () => {
 
 // 从缓存快速构建初始菜单（避免白屏）
 const loadMenusFromCache = () => {
-  const storedMenus = localStorage.getItem('menus')
+  const storedMenus = storage.getItem('menus')
   if (storedMenus) {
     try {
       const menus = JSON.parse(storedMenus)
@@ -130,8 +133,8 @@ const refreshMenusFromServer = async () => {
       userInfo.value = res.data.user
       const menus = res.data.menus || []
       // 始终更新缓存和菜单树（空数组也要更新，避免缓存脏数据）
-      localStorage.setItem('menus', JSON.stringify(menus))
-      localStorage.setItem('userInfo', JSON.stringify(res.data.user))
+      storage.setItem('menus', JSON.stringify(menus))
+      storage.setItem('userInfo', JSON.stringify(res.data.user))
       menuList.value = buildMenuTree(menus)
     }
   } catch (e) {

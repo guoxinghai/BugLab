@@ -8,9 +8,12 @@ import com.buglab.common.Result;
 import com.buglab.entity.*;
 import com.buglab.mapper.FlowApprovalRecordMapper;
 import com.buglab.mapper.FlowDefinitionMapper;
+import com.buglab.mapper.FlowDistributionMapper;
+import com.buglab.mapper.FlowFormFieldMapper;
 import com.buglab.mapper.FlowInstanceMapper;
 import com.buglab.mapper.FlowNodeMapper;
 import com.buglab.mapper.UserRoleMapper;
+import com.buglab.mapper.UserMapper;
 import com.buglab.service.FlowInstanceService;
 import com.buglab.utils.JwtUtils;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -32,6 +35,9 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
     private FlowInstanceMapper flowInstanceMapper;
 
     @Resource
+    private UserMapper userMapper;
+
+    @Resource
     private FlowDefinitionMapper flowDefinitionMapper;
 
     @Resource
@@ -39,6 +45,12 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
 
     @Resource
     private FlowApprovalRecordMapper flowApprovalRecordMapper;
+
+    @Resource
+    private FlowFormFieldMapper flowFormFieldMapper;
+
+    @Resource
+    private FlowDistributionMapper flowDistributionMapper;
 
     @Resource
     private UserRoleMapper userRoleMapper;
@@ -143,14 +155,13 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
 
             IPage<FlowInstance> pageResult = flowInstanceMapper.selectPage(page, wrapper);
 
-            // 按角色过滤：只返回当前节点角色与用户角色匹配的实例
-            List<FlowInstance> filtered = new ArrayList<>();
+            // 按角色/分发记录过滤，并附加节点信息
+            List<Map<String, Object>> filtered = new ArrayList<>();
             for (FlowInstance instance : pageResult.getRecords()) {
                 if (instance.getCurrentNodeId() != null) {
                     FlowNode currentNode = flowNodeMapper.selectById(instance.getCurrentNodeId());
-                    if (currentNode != null && currentNode.getRoleId() != null
-                            && userRoleIds.contains(currentNode.getRoleId())) {
-                        filtered.add(instance);
+                    if (currentNode != null && canHandleNode(userId, instance, currentNode)) {
+                        filtered.add(wrapInstanceWithNode(instance, currentNode));
                     }
                 }
             }
@@ -178,8 +189,16 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
 
             IPage<FlowInstance> pageResult = flowInstanceMapper.selectPage(page, wrapper);
 
+            // 附加当前节点名称
+            List<Map<String, Object>> records = new ArrayList<>();
+            for (FlowInstance instance : pageResult.getRecords()) {
+                FlowNode currentNode = instance.getCurrentNodeId() != null
+                        ? flowNodeMapper.selectById(instance.getCurrentNodeId()) : null;
+                records.add(wrapInstanceWithNode(instance, currentNode));
+            }
+
             Map<String, Object> data = new HashMap<>();
-            data.put("records", pageResult.getRecords());
+            data.put("records", records);
             data.put("total", pageResult.getTotal());
 
             return Result.success(data);
@@ -197,9 +216,17 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
             // 查询用户处理过的流程
             List<FlowInstance> instances = flowInstanceMapper.selectHandledByUserId(userId);
 
+            // 附加当前节点名称
+            List<Map<String, Object>> records = new ArrayList<>();
+            for (FlowInstance instance : instances) {
+                FlowNode currentNode = instance.getCurrentNodeId() != null
+                        ? flowNodeMapper.selectById(instance.getCurrentNodeId()) : null;
+                records.add(wrapInstanceWithNode(instance, currentNode));
+            }
+
             Map<String, Object> data = new HashMap<>();
-            data.put("records", instances);
-            data.put("total", instances.size());
+            data.put("records", records);
+            data.put("total", records.size());
 
             return Result.success(data);
         } catch (Exception e) {
@@ -217,16 +244,22 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
         // 获取审批记录
         List<FlowApprovalRecord> records = flowApprovalRecordMapper.selectByInstanceId(id);
 
+        // 获取流程节点和表单字段定义（用于前端展示流转关系和字段值）
+        List<FlowNode> nodes = flowNodeMapper.selectByFlowId(instance.getFlowId());
+        List<FlowFormField> fields = flowFormFieldMapper.selectByFlowId(instance.getFlowId());
+
         Map<String, Object> data = new HashMap<>();
         data.put("instance", instance);
         data.put("records", records);
+        data.put("nodes", nodes);
+        data.put("fields", fields);
 
         return Result.success(data);
     }
 
     @Override
     @Transactional
-    public Result<Void> approve(Long id, String comment, String token) {
+    public Result<Void> approve(Long id, String comment, Map<String, Object> formData, String token) {
         try {
             Claims claims = jwtUtils.verifyToken(token.startsWith("Bearer ") ? token.substring(7) : token);
             Long userId = claims.get("userId", Long.class);
@@ -247,12 +280,14 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
                 return Result.error("当前节点不存在");
             }
 
-            // 权限校验：检查用户是否拥有当前节点所需的角色
-            if (currentNode.getRoleId() != null) {
-                List<Long> userRoleIds = userRoleMapper.getRoleIdsByUserId(userId);
-                if (!userRoleIds.contains(currentNode.getRoleId())) {
-                    return Result.error("您没有审批此节点的权限");
-                }
+            // 权限校验
+            if (!canHandleNode(userId, instance, currentNode)) {
+                return Result.error("您没有审批此节点的权限");
+            }
+
+            // 如果是发起节点（被驳回后重新提交），允许更新表单数据
+            if ("start".equals(currentNode.getNodeType()) && formData != null && !formData.isEmpty()) {
+                instance.setFormData(objectMapper.writeValueAsString(formData));
             }
 
             // 记录审批
@@ -266,9 +301,9 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
             record.setComment(comment);
             flowApprovalRecordMapper.insert(record);
 
-            // 获取下一节点
+            // 获取下一节点（跳过已分发的分发节点）
             List<FlowNode> nodes = flowNodeMapper.selectByFlowId(instance.getFlowId());
-            FlowNode nextNode = getNextNode(nodes, currentNode.getNodeOrder());
+            FlowNode nextNode = getNextNodeSkippingDistributed(nodes, currentNode.getNodeOrder(), instance.getId());
 
             if (nextNode == null) {
                 // 没有下一节点，流程结束（最后一个节点通过后流程办结）
@@ -305,12 +340,9 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
                 return Result.error("当前节点不存在");
             }
 
-            // 权限校验：检查用户是否拥有当前节点所需的角色
-            if (currentNode.getRoleId() != null) {
-                List<Long> userRoleIds = userRoleMapper.getRoleIdsByUserId(userId);
-                if (!userRoleIds.contains(currentNode.getRoleId())) {
-                    return Result.error("您没有驳回此节点的权限");
-                }
+            // 权限校验
+            if (!canHandleNode(userId, instance, currentNode)) {
+                return Result.error("您没有驳回此节点的权限");
             }
 
             // 记录驳回
@@ -346,6 +378,210 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
         }
     }
 
+    @Override
+    public Result<Map<String, Object>> getAssignableUsers(Long id) {
+        FlowInstance instance = flowInstanceMapper.selectById(id);
+        if (instance == null) {
+            return Result.error("流程实例不存在");
+        }
+
+        // 获取审核员角色(roleId=2)和复核员角色(roleId=3)下的所有用户
+        List<Map<String, Object>> auditors = userRoleMapper.selectUsersByRoleId(2L);
+        List<Map<String, Object>> reviewers = userRoleMapper.selectUsersByRoleId(3L);
+
+        Map<String, Object> data = new HashMap<>();
+        data.put("auditors", auditors);
+        data.put("reviewers", reviewers);
+
+        return Result.success(data);
+    }
+
+    @Override
+    @Transactional
+    public Result<Void> distribute(Long id, Map<String, Object> params, String token) {
+        try {
+            Claims claims = jwtUtils.verifyToken(token.startsWith("Bearer ") ? token.substring(7) : token);
+            Long userId = claims.get("userId", Long.class);
+            String username = claims.get("username", String.class);
+
+            FlowInstance instance = flowInstanceMapper.selectById(id);
+            if (instance == null) {
+                return Result.error("流程实例不存在");
+            }
+
+            if (!"processing".equals(instance.getStatus())) {
+                return Result.error("流程已结束");
+            }
+
+            FlowNode currentNode = flowNodeMapper.selectById(instance.getCurrentNodeId());
+            if (currentNode == null || !"distribute".equals(currentNode.getNodeType())) {
+                return Result.error("当前节点不是分发节点");
+            }
+
+            // 权限校验
+            if (!canHandleNode(userId, instance, currentNode)) {
+                return Result.error("您没有操作此分发节点的权限");
+            }
+
+            // 获取分发数据
+            List<Integer> auditorIds = (List<Integer>) params.get("auditorIds");
+            List<Integer> reviewerIds = (List<Integer>) params.get("reviewerIds");
+
+            if ((auditorIds == null || auditorIds.isEmpty()) && (reviewerIds == null || reviewerIds.isEmpty())) {
+                return Result.error("请至少分配一个审核员或复核员");
+            }
+
+            // 保存分发记录
+            saveDistributionRecords(instance.getId(), auditorIds, 2L); // 审核员 roleId=2
+            saveDistributionRecords(instance.getId(), reviewerIds, 3L); // 复核员 roleId=3
+
+            // 记录分发操作
+            FlowApprovalRecord record = new FlowApprovalRecord();
+            record.setInstanceId(id);
+            record.setNodeId(currentNode.getId());
+            record.setNodeName(currentNode.getNodeName());
+            record.setHandlerId(userId);
+            record.setHandlerName(username);
+            record.setAction("distribute");
+            record.setComment("分发处理人");
+            flowApprovalRecordMapper.insert(record);
+
+            // 流转到下一节点
+            List<FlowNode> nodes = flowNodeMapper.selectByFlowId(instance.getFlowId());
+            FlowNode nextNode = getNextNode(nodes, currentNode.getNodeOrder());
+
+            if (nextNode == null) {
+                instance.setStatus("approved");
+                instance.setCurrentNodeId(null);
+            } else {
+                instance.setCurrentNodeId(nextNode.getId());
+            }
+
+            flowInstanceMapper.updateById(instance);
+
+            return Result.success("分发成功");
+        } catch (Exception e) {
+            return Result.error("分发失败：" + e.getMessage());
+        }
+    }
+
+    @Override
+    public Result<Map<String, Object>> getAllProcessingFlows(Integer pageNum, Integer pageSize, String keyword) {
+        Page<FlowInstance> page = new Page<>(pageNum, pageSize);
+        LambdaQueryWrapper<FlowInstance> wrapper = new LambdaQueryWrapper<>();
+        wrapper.eq(FlowInstance::getStatus, "processing");
+        if (keyword != null && !keyword.trim().isEmpty()) {
+            wrapper.like(FlowInstance::getFlowName, keyword.trim());
+        }
+        wrapper.orderByDesc(FlowInstance::getCreateTime);
+
+        IPage<FlowInstance> pageResult = flowInstanceMapper.selectPage(page, wrapper);
+
+        // 附加当前节点名称
+        List<Map<String, Object>> records = new ArrayList<>();
+        for (FlowInstance instance : pageResult.getRecords()) {
+            FlowNode currentNode = instance.getCurrentNodeId() != null
+                    ? flowNodeMapper.selectById(instance.getCurrentNodeId()) : null;
+            Map<String, Object> map = wrapInstanceWithNode(instance, currentNode);
+            // 附加审批记录数量
+            List<FlowApprovalRecord> approvalRecords = flowApprovalRecordMapper.selectByInstanceId(instance.getId());
+            map.put("_approvalCount", approvalRecords != null ? approvalRecords.size() : 0);
+            records.add(map);
+        }
+
+        Map<String, Object> data = new HashMap<>();
+        data.put("records", records);
+        data.put("total", pageResult.getTotal());
+
+        return Result.success(data);
+    }
+
+    @Override
+    @Transactional
+    public Result<Void> deleteFlowInstance(Long id) {
+        FlowInstance instance = flowInstanceMapper.selectById(id);
+        if (instance == null) {
+            return Result.error("流程实例不存在");
+        }
+
+        // 删除关联的审批记录
+        flowApprovalRecordMapper.deleteByInstanceId(id);
+        // 删除关联的分发记录
+        flowDistributionMapper.deleteByInstanceId(id);
+        // 删除流程实例
+        flowInstanceMapper.deleteById(id);
+
+        return Result.success("删除成功");
+    }
+
+    // ==================== 私有辅助方法 ====================
+
+    /**
+     * 判断用户是否有权限处理当前节点。
+     * 规则：
+     * 1. 若该节点之前存在分发节点，且该节点是 audit/review 类型：只有被分发的用户可处理
+     * 2. 否则按角色判断：用户需拥有该节点绑定的角色
+     */
+    private boolean canHandleNode(Long userId, FlowInstance instance, FlowNode currentNode) {
+        if (currentNode.getRoleId() == null) {
+            return true; // 无角色限制
+        }
+
+        // 查找该节点之前是否存在分发节点
+        List<FlowNode> allNodes = flowNodeMapper.selectByFlowId(instance.getFlowId());
+        FlowNode distributeNode = findPreviousDistributeNode(allNodes, currentNode.getNodeOrder());
+
+        // 分发节点之后且当前节点是 audit/review — 检查分发分配
+        if (distributeNode != null
+                && ("audit".equals(currentNode.getNodeType()) || "review".equals(currentNode.getNodeType()))) {
+            List<FlowDistribution> distributions = flowDistributionMapper
+                    .selectByInstanceAndRole(instance.getId(), currentNode.getRoleId());
+            for (FlowDistribution dist : distributions) {
+                if (dist.getUserId().equals(userId)) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        // 默认角色校验
+        List<Long> userRoleIds = userRoleMapper.getRoleIdsByUserId(userId);
+        return userRoleIds.contains(currentNode.getRoleId());
+    }
+
+    /**
+     * 查找当前节点之前的分发节点
+     */
+    private FlowNode findPreviousDistributeNode(List<FlowNode> nodes, int currentNodeOrder) {
+        for (FlowNode node : nodes) {
+            if ("distribute".equals(node.getNodeType()) && node.getNodeOrder() < currentNodeOrder) {
+                return node;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * 保存分发记录
+     */
+    private void saveDistributionRecords(Long instanceId, List<Integer> userIds, Long roleId) {
+        if (userIds == null || userIds.isEmpty()) return;
+        for (Integer uid : userIds) {
+            // 查询用户名
+            com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper<com.buglab.entity.User> wrapper =
+                    new com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper<>();
+            wrapper.eq(com.buglab.entity.User::getId, uid.longValue());
+            com.buglab.entity.User user = userMapper.selectById(uid.longValue());
+
+            FlowDistribution dist = new FlowDistribution();
+            dist.setInstanceId(instanceId);
+            dist.setRoleId(roleId);
+            dist.setUserId(uid.longValue());
+            dist.setUserName(user != null ? user.getUsername() : String.valueOf(uid));
+            flowDistributionMapper.insert(dist);
+        }
+    }
+
     private FlowNode getNextNode(List<FlowNode> nodes, int currentOrder) {
         for (FlowNode node : nodes) {
             if (node.getNodeOrder() > currentOrder) {
@@ -355,6 +591,22 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
         return null;
     }
 
+    /**
+     * 获取下一个节点，跳过已经分发过的分发节点。
+     * 场景：驳回后重新提交时，分发节点不应该再次经过。
+     */
+    private FlowNode getNextNodeSkippingDistributed(List<FlowNode> nodes, int currentOrder, Long instanceId) {
+        // 检查该实例是否已有分发记录
+        List<FlowDistribution> existingDistributions = flowDistributionMapper.selectByInstanceId(instanceId);
+        boolean alreadyDistributed = existingDistributions != null && !existingDistributions.isEmpty();
+
+        FlowNode nextNode = getNextNode(nodes, currentOrder);
+        while (nextNode != null && "distribute".equals(nextNode.getNodeType()) && alreadyDistributed) {
+            nextNode = getNextNode(nodes, nextNode.getNodeOrder());
+        }
+        return nextNode;
+    }
+
     private FlowNode getNodeByOrder(List<FlowNode> nodes, int order) {
         for (FlowNode node : nodes) {
             if (node.getNodeOrder() == order) {
@@ -362,5 +614,30 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
             }
         }
         return nodes.get(0); // 默认返回第一个节点
+    }
+
+    /**
+     * 将 FlowInstance 转为 Map，并附加当前节点的名称和类型信息
+     */
+    private Map<String, Object> wrapInstanceWithNode(FlowInstance instance, FlowNode currentNode) {
+        Map<String, Object> map = new HashMap<>();
+        map.put("id", instance.getId());
+        map.put("flowId", instance.getFlowId());
+        map.put("flowName", instance.getFlowName());
+        map.put("formData", instance.getFormData());
+        map.put("status", instance.getStatus());
+        map.put("currentNodeId", instance.getCurrentNodeId());
+        map.put("startUserId", instance.getStartUserId());
+        map.put("startUserName", instance.getStartUserName());
+        map.put("createTime", instance.getCreateTime());
+        map.put("updateTime", instance.getUpdateTime());
+        if (currentNode != null) {
+            map.put("_nodeName", currentNode.getNodeName());
+            map.put("_nodeType", currentNode.getNodeType());
+        } else {
+            map.put("_nodeName", "已结束");
+            map.put("_nodeType", "end");
+        }
+        return map;
     }
 }

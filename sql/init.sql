@@ -166,17 +166,19 @@ CREATE TABLE `flow_approval_record` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='流程审批记录表';
 
 -- =====================================================
--- 11. 分发配置表
+-- 11. 分发配置表（修改为通用 roleId+userId 结构）
 -- =====================================================
 DROP TABLE IF EXISTS `flow_distribution`;
 CREATE TABLE `flow_distribution` (
     `id` BIGINT NOT NULL AUTO_INCREMENT COMMENT 'ID',
     `instance_id` BIGINT NOT NULL COMMENT '流程实例ID',
-    `auditor_id` BIGINT NOT NULL COMMENT '指定的审核员用户ID',
-    `auditor_name` VARCHAR(50) DEFAULT NULL COMMENT '审核员姓名',
+    `role_id` BIGINT NOT NULL COMMENT '角色ID：2-审核员 3-复核员',
+    `user_id` BIGINT NOT NULL COMMENT '被分配的用户ID',
+    `user_name` VARCHAR(50) DEFAULT NULL COMMENT '用户名',
     `create_time` DATETIME DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
     PRIMARY KEY (`id`),
-    KEY `idx_instance_id` (`instance_id`)
+    KEY `idx_instance_id` (`instance_id`),
+    KEY `idx_instance_role` (`instance_id`, `role_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='分发配置表';
 
 -- =====================================================
@@ -237,13 +239,33 @@ INSERT INTO `sys_role` (`id`, `role_name`, `role_key`, `role_type`, `remark`) VA
 (5, '发起人', 'initiator', 1, '流程发起人'),
 (6, '分发员', 'distributor', 1, '流程分发员');
 
--- 管理员用户（密码：123456，BCrypt加密）
+-- 初始用户（密码均为 123456，BCrypt加密）
 INSERT INTO `sys_user` (`id`, `username`, `password`, `real_name`, `status`) VALUES
-(1, 'admin', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '系统管理员', 1);
+(1, 'admin', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '系统管理员', 1),
+(2, 'tjr001', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '发起人01', 1),
+(3, 'tjr002', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '发起人02', 1),
+(4, 'shy001', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '审核员01', 1),
+(5, 'shy002', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '审核员02', 1),
+(6, 'fhy001', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '复核员01', 1),
+(7, 'fhy002', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '复核员02', 1),
+(8, 'ld001', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '领导01', 1),
+(9, 'ld002', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '领导02', 1),
+(10, 'ffy001', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '分发员01', 1),
+(11, 'ffy002', '$2a$10$hLStMf97MfFf9tVeMB8.Ju3ot2Ts7We4KGvP2rJx9qXgl/X38TS2q', '分发员02', 1);
 
--- 管理员角色关联
+-- 用户角色关联
 INSERT INTO `sys_user_role` (`user_id`, `role_id`) VALUES
-(1, 1);
+(1, 1),
+-- 发起人 (role_id=5)
+(2, 5), (3, 5),
+-- 审核员 (role_id=2)
+(4, 2), (5, 2),
+-- 复核员 (role_id=3)
+(6, 3), (7, 3),
+-- 领导 (role_id=4)
+(8, 4), (9, 4),
+-- 分发员 (role_id=6)
+(10, 6), (11, 6);
 
 -- 菜单数据
 INSERT INTO `sys_menu` (`id`, `menu_name`, `menu_path`, `menu_component`, `menu_icon`, `parent_id`, `sort`) VALUES
@@ -257,8 +279,31 @@ INSERT INTO `sys_menu` (`id`, `menu_name`, `menu_path`, `menu_component`, `menu_
 (8, '流程查询', 'query', 'flow/query/index', 'Search', 4, 4),
 (9, 'Bug管理', 'bug', 'Layout', 'Warning', 0, 3),
 (10, 'Bug列表', 'list', 'bug/list/index', 'List', 9, 1),
-(11, '首页', 'dashboard', 'dashboard/index', 'HomeFilled', 0, 0);
+(11, '首页', 'dashboard', 'dashboard/index', 'HomeFilled', 0, 0),
+(12, '流程监控', 'admin', 'flow/admin/index', 'Monitor', 4, 5),
+(13, '平台介绍', 'intro', 'intro/index', 'InfoFilled', 0, 4);
 
--- 管理员角色菜单权限（全部菜单）
+-- 角色菜单权限
+-- 管理员：全部菜单
 INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
-(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (1, 10), (1, 11);
+(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (1, 10), (1, 11), (1, 12), (1, 13);
+
+-- 发起人：首页 + 流程管理(发起流程、我的待办、流程查询) + 平台介绍
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
+(5, 11), (5, 4), (5, 6), (5, 7), (5, 8), (5, 13);
+
+-- 审核员：首页 + 流程管理(我的待办、流程查询) + 平台介绍
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
+(2, 11), (2, 4), (2, 7), (2, 8), (2, 13);
+
+-- 复核员：首页 + 流程管理(我的待办、流程查询) + 平台介绍
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
+(3, 11), (3, 4), (3, 7), (3, 8), (3, 13);
+
+-- 领导：首页 + 流程管理(我的待办、流程查询) + 平台介绍
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
+(4, 11), (4, 4), (4, 7), (4, 8), (4, 13);
+
+-- 分发员：首页 + 流程管理(我的待办、流程查询) + 平台介绍
+INSERT INTO `sys_role_menu` (`role_id`, `menu_id`) VALUES
+(6, 11), (6, 4), (6, 7), (6, 8), (6, 13);
