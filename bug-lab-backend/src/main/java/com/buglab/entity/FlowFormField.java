@@ -15,6 +15,8 @@ public class FlowFormField {
     private Long flowId;
     private String fieldName;
     private String fieldType;
+    private Integer maxLength;
+    private Integer required;
     private Integer sort;
     private String createTime;
 }

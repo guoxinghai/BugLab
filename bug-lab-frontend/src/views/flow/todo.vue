@@ -37,13 +37,15 @@
             <el-form-item
               v-for="field in handleDialog.fields"
               :key="field.id"
-              :label="field.fieldName"
+              :label="field.fieldName + (field.required === 1 ? ' *' : '')"
             >
               <el-input
                 v-if="field.fieldType === 'text'"
                 v-model="handleDialog.formData[field.fieldName]"
                 :disabled="!handleDialog.isStartNode"
                 :placeholder="handleDialog.isStartNode ? '请输入' + field.fieldName : ''"
+                :maxlength="field.maxLength && Number(field.maxLength) > 0 ? Number(field.maxLength) : undefined"
+                :show-word-limit="handleDialog.isStartNode && field.maxLength && Number(field.maxLength) > 0"
               />
               <el-input
                 v-else-if="field.fieldType === 'textarea'"
@@ -52,6 +54,8 @@
                 :rows="2"
                 :disabled="!handleDialog.isStartNode"
                 :placeholder="handleDialog.isStartNode ? '请输入' + field.fieldName : ''"
+                :maxlength="field.maxLength && Number(field.maxLength) > 0 ? Number(field.maxLength) : undefined"
+                :show-word-limit="handleDialog.isStartNode && field.maxLength && Number(field.maxLength) > 0"
               />
               <el-date-picker
                 v-else-if="field.fieldType === 'date'"
@@ -68,7 +72,14 @@
 
         <el-form label-width="100px" style="margin-top: 16px">
           <el-form-item label="处理意见">
-            <el-input v-model="handleDialog.comment" type="textarea" :rows="3" placeholder="请输入处理意见" />
+            <el-input
+              v-model="handleDialog.comment"
+              type="textarea"
+              :rows="3"
+              maxlength="100"
+              show-word-limit
+              placeholder="请输入处理意见（最多100字）"
+            />
           </el-form-item>
         </el-form>
       </div>
@@ -94,7 +105,20 @@
           style="margin-bottom: 16px"
         />
 
-        <el-row :gutter="24">
+        <!-- 表单字段（只读展示） -->
+        <div class="section-title">表单数据</div>
+        <el-descriptions :column="2" border v-if="distDialog.fields.length > 0">
+          <el-descriptions-item
+            v-for="field in distDialog.fields"
+            :key="field.id"
+            :label="field.fieldName"
+          >
+            {{ distDialog.formData[field.fieldName] ?? '-' }}
+          </el-descriptions-item>
+        </el-descriptions>
+        <el-empty v-else description="暂无表单字段" :image-size="50" />
+
+        <el-row :gutter="24" style="margin-top: 16px">
           <!-- 审核员 -->
           <el-col :span="12">
             <div class="dist-panel">
@@ -146,7 +170,14 @@
 
         <el-form label-width="100px" style="margin-top: 16px">
           <el-form-item label="处理意见">
-            <el-input v-model="distDialog.comment" type="textarea" :rows="2" placeholder="可选：分发备注" />
+            <el-input
+              v-model="distDialog.comment"
+              type="textarea"
+              :rows="2"
+              maxlength="100"
+              show-word-limit
+              placeholder="可选：分发备注（最多100字）"
+            />
           </el-form-item>
         </el-form>
       </div>
@@ -279,7 +310,9 @@ const distDialog = reactive({
   auditors: [] as any[],
   reviewers: [] as any[],
   selectedAuditors: [] as number[],
-  selectedReviewers: [] as number[]
+  selectedReviewers: [] as number[],
+  fields: [] as any[],
+  formData: {} as Record<string, any>
 })
 
 // 详情弹窗
@@ -327,7 +360,7 @@ const showHandleDialog = async (row: any) => {
 
   if (currentNode && currentNode.nodeType === 'distribute') {
     // 分发节点 → 显示分发对话框
-    showDistributeDialog(row)
+    showDistributeDialog(row, res.data)
   } else {
     // 普通节点 → 显示审批对话框（含表单字段）
     const isStartNode = currentNode && currentNode.nodeType === 'start'
@@ -363,13 +396,32 @@ const showHandleDialog = async (row: any) => {
   }
 }
 
-const showDistributeDialog = async (row: any) => {
+const showDistributeDialog = async (row: any, detailData?: any) => {
   distDialog.visible = true
   distDialog.loading = true
   distDialog.instanceId = row.id
   distDialog.comment = ''
   distDialog.selectedAuditors = []
   distDialog.selectedReviewers = []
+
+  // 解析表单字段与已填值（只读展示）
+  const fields = (detailData && detailData.fields) || []
+  const instance = detailData && detailData.instance
+  let formData: Record<string, any> = {}
+  if (instance && instance.formData) {
+    try {
+      formData = JSON.parse(instance.formData)
+    } catch (e) {
+      formData = {}
+    }
+  }
+  for (const field of fields) {
+    if (!(field.fieldName in formData)) {
+      formData[field.fieldName] = ''
+    }
+  }
+  distDialog.fields = fields
+  distDialog.formData = formData
 
   try {
     const res: any = await getAssignableUsers(row.id)
@@ -498,6 +550,23 @@ const getRecordTagType = (action: string) => {
 }
 
 const handleApprove = async () => {
+  // 补正（发起节点）时校验表单：必填项 + 长度上限
+  if (handleDialog.isStartNode) {
+    for (const field of handleDialog.fields) {
+      const val = handleDialog.formData[field.fieldName]
+      const str = val == null ? '' : String(val)
+      if (field.required === 1 && !str.trim()) {
+        ElMessage.error(`字段【${field.fieldName}】为必填项，请填写`)
+        return
+      }
+      if ((field.fieldType === 'text' || field.fieldType === 'textarea') &&
+          field.maxLength && Number(field.maxLength) > 0 && str.length > Number(field.maxLength)) {
+        ElMessage.error(`字段【${field.fieldName}】长度不能超过${field.maxLength}字`)
+        return
+      }
+    }
+  }
+
   const formData = handleDialog.isStartNode ? { ...handleDialog.formData } : undefined
   const res: any = await approveFlow(handleDialog.instanceId!, handleDialog.comment, formData)
   if (res.code === 200) {

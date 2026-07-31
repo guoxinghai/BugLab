@@ -102,6 +102,8 @@ CREATE TABLE `flow_form_field` (
     `flow_id` BIGINT NOT NULL COMMENT '流程ID',
     `field_name` VARCHAR(50) NOT NULL COMMENT '字段名称',
     `field_type` VARCHAR(20) NOT NULL COMMENT '字段类型：text/date/textarea',
+    `max_length` INT DEFAULT NULL COMMENT '长度上限（文本/多行文本），NULL或0表示不限制',
+    `required` TINYINT DEFAULT 0 COMMENT '是否必填：0-非必填 1-必填',
     `sort` INT DEFAULT 0 COMMENT '排序',
     `create_time` DATETIME DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
     PRIMARY KEY (`id`),

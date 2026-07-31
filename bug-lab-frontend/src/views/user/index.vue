@@ -104,8 +104,8 @@ const roleList = ref<any[]>([])
 
 const search = reactive({
   name: '',
-  roleId: null,
-  status: null
+  roleId: undefined as number | undefined,
+  status: undefined as number | undefined
 })
 
 const pagination = reactive({
@@ -114,23 +114,31 @@ const pagination = reactive({
   total: 0
 })
 
+interface UserForm {
+  id: number | null
+  username: string
+  realName: string
+  password?: string
+  status: number
+}
+
 const dialog = reactive({
   visible: false,
   title: '',
   type: 'add',
   form: {
-    id: null,
+    id: null as number | null,
     username: '',
     realName: '',
     password: '',
     status: 1
-  }
+  } as UserForm
 })
 
 const roleDialog = reactive({
   visible: false,
-  userId: null,
-  selectedRoles: []
+  userId: null as number | null,
+  selectedRoles: [] as number[]
 })
 
 const loadUsers = async () => {
@@ -156,8 +164,8 @@ const loadRoles = async () => {
 
 const resetSearch = () => {
   search.name = ''
-  search.roleId = null
-  search.status = null
+  search.roleId = undefined
+  search.status = undefined
   loadUsers()
 }
 
@@ -180,7 +188,7 @@ const handleSave = async () => {
   if (dialog.type === 'add') {
     res = await addUser(dialog.form)
   } else {
-    res = await updateUser(dialog.form.id, dialog.form)
+    res = await updateUser(dialog.form.id!, dialog.form)
   }
 
   if ((res as any).code === 200) {
@@ -214,7 +222,7 @@ const showAssignRoleDialog = (row: any) => {
 }
 
 const handleAssignRoles = async () => {
-  const res: any = await assignRoles(roleDialog.userId, roleDialog.selectedRoles)
+  const res: any = await assignRoles(roleDialog.userId!, roleDialog.selectedRoles)
   if (res.code === 200) {
     ElMessage.success('角色分配成功')
     roleDialog.visible = false

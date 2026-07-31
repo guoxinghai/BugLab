@@ -36,15 +36,24 @@
         <div class="form-config">
           <h3>表单字段配置</h3>
           <div v-for="(field, index) in designer.fields" :key="index" class="field-item">
-            <el-input v-model="field.fieldName" placeholder="字段名称" style="width: 200px" />
-            <el-select v-model="field.fieldType" placeholder="字段类型" style="width: 150px">
+            <el-input v-model="field.fieldName" placeholder="字段名称" style="width: 160px" />
+            <el-select v-model="field.fieldType" placeholder="字段类型" style="width: 120px">
               <el-option label="文本" value="text" />
               <el-option label="日期" value="date" />
               <el-option label="多行文本" value="textarea" />
             </el-select>
+            <el-input
+              v-if="field.fieldType === 'text' || field.fieldType === 'textarea'"
+              v-model="field.maxLength"
+              type="number"
+              :min="1"
+              placeholder="长度上限"
+              style="width: 110px"
+            />
+            <el-checkbox v-model="field.required" :true-value="1" :false-value="0">必填</el-checkbox>
             <el-button type="danger" size="small" @click="designer.fields.splice(index, 1)">删除</el-button>
           </div>
-          <el-button type="primary" size="small" @click="designer.fields.push({ fieldName: '', fieldType: 'text' })">添加字段</el-button>
+          <el-button type="primary" size="small" @click="designer.fields.push({ fieldName: '', fieldType: 'text', maxLength: null, required: 0 })">添加字段</el-button>
         </div>
 
         <!-- 节点配置 -->
@@ -259,7 +268,9 @@ const handleDownload = async (row: any) => {
     流程ID: row.id,
     表单字段: fields.map(f => ({
       字段名称: f.fieldName,
-      字段类型: f.fieldType === 'text' ? '文本' : f.fieldType === 'date' ? '日期' : f.fieldType === 'textarea' ? '多行文本' : f.fieldType
+      字段类型: f.fieldType === 'text' ? '文本' : f.fieldType === 'date' ? '日期' : f.fieldType === 'textarea' ? '多行文本' : f.fieldType,
+      长度上限: (f.maxLength && Number(f.maxLength) > 0) ? Number(f.maxLength) + '字' : '不限制',
+      是否必填: f.required === 1 ? '是' : '否'
     })),
     流程节点: nodeDesc,
     流转关系: flowPath,

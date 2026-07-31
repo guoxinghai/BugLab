@@ -123,14 +123,33 @@ public class FlowDefinitionServiceImpl implements FlowDefinitionService {
         // 保存表单字段
         List<Map<String, Object>> fieldList = (List<Map<String, Object>>) params.get("fields");
         if (fieldList != null) {
-            for (Map<String, Object> fieldMap : fieldList) {
+            for (int i = 0; i < fieldList.size(); i++) {
+                Map<String, Object> fieldMap = fieldList.get(i);
                 FlowFormField field = new FlowFormField();
                 field.setFlowId(flowId);
                 field.setFieldName((String) fieldMap.get("fieldName"));
                 field.setFieldType((String) fieldMap.get("fieldType"));
-                Object sortObj = fieldMap.get("sort");
-                if (sortObj instanceof Number) {
-                    field.setSort(((Number) sortObj).intValue());
+                // 顺序取数组下标，保证配置顺序与展示顺序一致
+                field.setSort(i);
+                // 长度上限（仅文本/多行文本有意义，空或0表示不限制）
+                Object maxLengthObj = fieldMap.get("maxLength");
+                if (maxLengthObj instanceof Number) {
+                    field.setMaxLength(((Number) maxLengthObj).intValue());
+                } else if (maxLengthObj instanceof String && !((String) maxLengthObj).trim().isEmpty()) {
+                    try {
+                        field.setMaxLength(Integer.parseInt(((String) maxLengthObj).trim()));
+                    } catch (NumberFormatException ignore) {
+                        field.setMaxLength(null);
+                    }
+                }
+                // 是否必填：兼容 Number(1/0) 与 Boolean
+                Object requiredObj = fieldMap.get("required");
+                if (requiredObj instanceof Number) {
+                    field.setRequired(((Number) requiredObj).intValue());
+                } else if (requiredObj instanceof Boolean) {
+                    field.setRequired(((Boolean) requiredObj) ? 1 : 0);
+                } else {
+                    field.setRequired(0);
                 }
                 flowFormFieldMapper.insert(field);
             }

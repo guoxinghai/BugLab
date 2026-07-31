@@ -102,6 +102,12 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
                 }
             }
 
+            // 校验表单字段（必填项 + 长度上限）
+            Result<Void> fieldCheck = validateFormData(flowId, formData);
+            if (fieldCheck != null) {
+                return fieldCheck;
+            }
+
             // 创建流程实例
             FlowInstance instance = new FlowInstance();
             instance.setFlowId(flowId);
@@ -274,6 +280,11 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
                 return Result.error("流程已结束");
             }
 
+            // 审批意见长度上限 100 字
+            if (comment != null && comment.length() > 100) {
+                return Result.error("审批意见长度不能超过100字");
+            }
+
             // 获取当前节点
             FlowNode currentNode = flowNodeMapper.selectById(instance.getCurrentNodeId());
             if (currentNode == null) {
@@ -285,9 +296,15 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
                 return Result.error("您没有审批此节点的权限");
             }
 
-            // 如果是发起节点（被驳回后重新提交），允许更新表单数据
-            if ("start".equals(currentNode.getNodeType()) && formData != null && !formData.isEmpty()) {
-                instance.setFormData(objectMapper.writeValueAsString(formData));
+            // 如果是发起节点（被驳回后重新提交/补正），允许更新表单数据并校验
+            if ("start".equals(currentNode.getNodeType())) {
+                if (formData != null && !formData.isEmpty()) {
+                    Result<Void> fieldCheck = validateFormData(instance.getFlowId(), formData);
+                    if (fieldCheck != null) {
+                        return fieldCheck;
+                    }
+                    instance.setFormData(objectMapper.writeValueAsString(formData));
+                }
             }
 
             // 记录审批
@@ -338,6 +355,11 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
             FlowNode currentNode = flowNodeMapper.selectById(instance.getCurrentNodeId());
             if (currentNode == null) {
                 return Result.error("当前节点不存在");
+            }
+
+            // 审批意见长度上限 100 字
+            if (comment != null && comment.length() > 100) {
+                return Result.error("审批意见长度不能超过100字");
             }
 
             // 权限校验
@@ -515,6 +537,36 @@ public class FlowInstanceServiceImpl implements FlowInstanceService {
     }
 
     // ==================== 私有辅助方法 ====================
+
+    /**
+     * 校验表单字段：必填项不能为空，文本/多行文本不能超过长度上限。
+     * 通过校验返回 null，否则返回错误 Result。
+     */
+    private Result<Void> validateFormData(Long flowId, Map<String, Object> formData) {
+        if (formData == null) {
+            return null;
+        }
+        List<FlowFormField> fields = flowFormFieldMapper.selectByFlowId(flowId);
+        for (FlowFormField field : fields) {
+            Object val = formData.get(field.getFieldName());
+            String str = (val == null) ? "" : val.toString();
+
+            // 必填校验
+            if (field.getRequired() != null && field.getRequired() == 1) {
+                if (str.trim().isEmpty()) {
+                    return Result.error("字段【" + field.getFieldName() + "】为必填项，请填写");
+                }
+            }
+
+            // 长度上限校验（仅文本/多行文本）
+            if (field.getMaxLength() != null && field.getMaxLength() > 0) {
+                if (str.length() > field.getMaxLength()) {
+                    return Result.error("字段【" + field.getFieldName() + "】长度不能超过" + field.getMaxLength() + "个字符");
+                }
+            }
+        }
+        return null;
+    }
 
     /**
      * 判断用户是否有权限处理当前节点。

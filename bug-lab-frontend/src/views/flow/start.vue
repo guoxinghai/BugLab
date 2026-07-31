@@ -18,15 +18,31 @@
     <!-- 发起流程对话框 -->
     <el-dialog v-model="startDialog.visible" :title="`发起流程 - ${startDialog.flowName}`" width="600px">
       <el-form :model="startDialog.formData" label-width="100px">
-        <el-form-item v-for="field in startDialog.fields" :key="field.id" :label="field.fieldName">
-          <el-input v-if="field.fieldType === 'text'" v-model="startDialog.formData[field.fieldName]" />
+        <el-form-item
+          v-for="field in startDialog.fields"
+          :key="field.id"
+          :label="field.fieldName + (field.required === 1 ? ' *' : '')"
+        >
+          <el-input
+            v-if="field.fieldType === 'text'"
+            v-model="startDialog.formData[field.fieldName]"
+            :maxlength="field.maxLength && Number(field.maxLength) > 0 ? Number(field.maxLength) : undefined"
+            :show-word-limit="field.maxLength && Number(field.maxLength) > 0"
+          />
           <el-date-picker
             v-else-if="field.fieldType === 'date'"
             v-model="startDialog.formData[field.fieldName]"
             type="date"
             placeholder="选择日期"
           />
-          <el-input v-else v-model="startDialog.formData[field.fieldName]" type="textarea" :rows="3" />
+          <el-input
+            v-else
+            v-model="startDialog.formData[field.fieldName]"
+            type="textarea"
+            :rows="3"
+            :maxlength="field.maxLength && Number(field.maxLength) > 0 ? Number(field.maxLength) : undefined"
+            :show-word-limit="field.maxLength && Number(field.maxLength) > 0"
+          />
         </el-form-item>
       </el-form>
       <template #footer>
@@ -73,6 +89,21 @@ const showStartDialog = async (flow: any) => {
 }
 
 const handleStart = async () => {
+  // 前端校验：必填项 + 长度上限
+  for (const field of startDialog.fields) {
+    const val = startDialog.formData[field.fieldName]
+    const str = val == null ? '' : String(val)
+    if (field.required === 1 && !str.trim()) {
+      ElMessage.error(`字段【${field.fieldName}】为必填项，请填写`)
+      return
+    }
+    if ((field.fieldType === 'text' || field.fieldType === 'textarea') &&
+        field.maxLength && Number(field.maxLength) > 0 && str.length > Number(field.maxLength)) {
+      ElMessage.error(`字段【${field.fieldName}】长度不能超过${field.maxLength}字`)
+      return
+    }
+  }
+
   const res: any = await startFlow({
     flowId: startDialog.flowId,
     formData: startDialog.formData
